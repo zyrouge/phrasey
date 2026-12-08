@@ -22,8 +22,7 @@ export interface PhraseyBridgeErrorResponse<E = string> {
 }
 
 export type PhraseyBridgeResponse<T, E = string> =
-    | PhraseyBridgeSuccessResponse<T>
-    | PhraseyBridgeErrorResponse<E>;
+    PhraseyBridgeSuccessResponse<T> | PhraseyBridgeErrorResponse<E>;
 
 export class PhraseyBridge {
     constructor(public baseUrl: string) {}

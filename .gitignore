@@ -3,4 +3,5 @@ dist
 docs-dist
 example/output-i18n
 docs/.vitepress/cache
-.yarn
+.yarn/cache
+.yarn/install-state.gz
