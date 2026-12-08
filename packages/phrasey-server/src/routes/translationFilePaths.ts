@@ -1,5 +1,5 @@
 import { PhraseyBuilder } from "phrasey";
-import { createPhraseyServerRoute } from "../route";
+import { createPhraseyServerRoute } from "../route.js";
 
 export const translationFilePathsRoute = createPhraseyServerRoute((server) => {
     server.server.route({

@@ -1,5 +1,5 @@
-import { PhraseyCldrJson } from "../json";
-import { PhraseyCldrLocaleBaseType } from "../localeBase";
+import { PhraseyCldrJson } from "../json.js";
+import { PhraseyCldrLocaleBaseType } from "../localeBase.js";
 
 export type PhraseyCldrLocaleNamesTerritoriesType<Code extends string> =
     PhraseyCldrLocaleBaseType<

@@ -1,9 +1,9 @@
 import {
     PhraseyCldrMiscLayout,
     PhraseyCldrMiscLayoutCharacterOrderType,
-} from "../../cldr";
-import { PhraseyLocaleDirectionType } from "../../locale";
-import { PhraseyRawLocaleCodeType } from "./codes";
+} from "../../cldr/index.js";
+import { PhraseyLocaleDirectionType } from "../../locale.js";
+import { PhraseyRawLocaleCodeType } from "./codes.js";
 
 export class PhraseyLocaleCodeLayout {
     /* eslint-disable indent */

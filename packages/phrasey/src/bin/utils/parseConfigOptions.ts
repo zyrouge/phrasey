@@ -1,6 +1,6 @@
 import { Option } from "commander";
 import p from "path";
-import { log, pico } from "./log";
+import { log, pico } from "./log.js";
 
 export const PhraseyCliConfigOptionFlags = {
     configFile: new Option("-p --config-file <path>", "Path to config file"),

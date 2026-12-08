@@ -1,5 +1,5 @@
 import p from "path";
-import { PhraseyLogger } from "./logger";
+import { PhraseyLogger } from "./logger.js";
 
 export interface PhraseyProps {
     cwd: string;

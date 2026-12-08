@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { PhraseyIdentifierRegex } from "../utils";
+import { PhraseyIdentifierRegex } from "../utils.js";
 
 export const PhraseyZSchemaKey = z.object({
     name: z.string().regex(PhraseyIdentifierRegex),

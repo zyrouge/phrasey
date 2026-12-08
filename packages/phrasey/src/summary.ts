@@ -2,7 +2,7 @@ import {
     PhraseyTranslation,
     PhraseyTranslationStats,
     PhraseyTranslationStatsJson,
-} from "./translation";
+} from "./translation.js";
 
 export interface PhraseySummaryOptions {
     keysCount: number;

@@ -1,5 +1,5 @@
-import { PhraseyError } from "./errors";
-import { PhraseySafeResolvePackage } from "./utils";
+import { PhraseyError } from "./errors.js";
+import { PhraseySafeResolvePackage } from "./utils.js";
 
 export interface PhraseyContentFormatter {
     extension: string;

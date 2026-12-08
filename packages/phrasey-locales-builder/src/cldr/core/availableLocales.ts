@@ -1,4 +1,4 @@
-import { PhraseyCldrJson } from "../json";
+import { PhraseyCldrJson } from "../json.js";
 
 export interface PhraseyCldrCoreAvailableLocalesType {
     availableLocales: {

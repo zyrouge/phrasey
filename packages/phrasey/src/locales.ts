@@ -1,8 +1,8 @@
-import { PhraseyContentFormats } from "./contentFormats";
-import { PhraseyResult } from "./result";
-import { PhraseyTransformer } from "./transformer";
-import { PhraseySafeResolvePackage } from "./utils";
-import { PhraseyZLocales, PhraseyZLocalesType } from "./z";
+import { PhraseyContentFormats } from "./contentFormats.js";
+import { PhraseyResult } from "./result.js";
+import { PhraseyTransformer } from "./transformer.js";
+import { PhraseySafeResolvePackage } from "./utils.js";
+import { PhraseyZLocales, PhraseyZLocalesType } from "./z/index.js";
 
 export * from "@zyrouge/phrasey-locales-shared";
 

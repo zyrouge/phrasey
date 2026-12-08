@@ -1,9 +1,9 @@
-import { PhraseyLocaleCodeDetailsType, PhraseyLocaleType } from "./locale";
+import { PhraseyLocaleCodeDetailsType, PhraseyLocaleType } from "./locale.js";
 import {
     PhraseyLocaleCodeLayout,
     PhraseyLocaleCodes,
     PhraseyLocaleCodesDetails,
-} from "./parsers";
+} from "./parsers/index.js";
 
 export interface PhraseyLocaleBuilderOptions {
     displayLocaleCode: string;

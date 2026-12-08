@@ -1,7 +1,7 @@
-import { PhraseyError } from "./errors";
-import { PhraseyTranslationStringParts } from "./translation";
-import { PhraseySafeResolvePackage } from "./utils";
-import { PhraseyZSchemaKeyType } from "./z";
+import { PhraseyError } from "./errors.js";
+import { PhraseyTranslationStringParts } from "./translation.js";
+import { PhraseySafeResolvePackage } from "./utils.js";
+import { PhraseyZSchemaKeyType } from "./z/index.js";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export interface PhraseyTranslationStringFormatter<T = any> {

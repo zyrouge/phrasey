@@ -12,7 +12,9 @@
     "author": "Zyrouge",
     "license": "MIT",
     "devDependencies": {
+        "phrasey": "*",
         "rimraf": "^6.1.4",
         "typescript": "^6.0.3"
-    }
+    },
+    "type": "module"
 }

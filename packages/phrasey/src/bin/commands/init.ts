@@ -1,12 +1,14 @@
 import { Command } from "commander";
-import { writeFile, exists, ensureDir } from "fs-extra";
+import fs from "fs-extra";
 import p from "path";
 import {
     PhraseyZConfigType,
     PhraseyZSchemaType,
     PhraseyZTranslationType,
-} from "../..";
-import { log } from "../utils/log";
+} from "../../index.js";
+import { log } from "../utils/log.js";
+
+const { writeFile, exists, ensureDir } = fs;
 
 export const InitCommand = new Command()
     .name("init")

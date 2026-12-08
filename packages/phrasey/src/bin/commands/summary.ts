@@ -1,6 +1,6 @@
 /* eslint-disable no-case-declarations */
 import { Command } from "commander";
-import { ensureFile, writeFile } from "fs-extra";
+import fs from "fs-extra";
 import p from "path";
 import {
     PhraseyTreeLike,
@@ -9,12 +9,14 @@ import {
     PhraseyContentFormats,
     PhraseySafeRun,
     PhraseyBuilder,
-} from "../../";
-import { log, pico } from "../utils/log";
+} from "../../index.js";
+import { log, pico } from "../utils/log.js";
 import {
     PhraseyCliConfigOptionFlags,
     parsePhraseyCliConfigOptions,
-} from "../utils/parseConfigOptions";
+} from "../utils/parseConfigOptions.js";
+
+const { ensureFile, writeFile } = fs;
 
 export const SummaryCommand = new Command()
     .name("summary")

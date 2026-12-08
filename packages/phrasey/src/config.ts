@@ -1,7 +1,7 @@
-import { PhraseyContentFormats } from "./contentFormats";
-import { PhraseyResult } from "./result";
-import { PhraseyTransformer } from "./transformer";
-import { PhraseyZConfig, PhraseyZConfigType } from "./z";
+import { PhraseyContentFormats } from "./contentFormats.js";
+import { PhraseyResult } from "./result.js";
+import { PhraseyTransformer } from "./transformer.js";
+import { PhraseyZConfig, PhraseyZConfigType } from "./z/index.js";
 
 export interface PhraseyConfigJson {
     z: PhraseyZConfigType;

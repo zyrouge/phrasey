@@ -1,8 +1,8 @@
 import fs from "fs-extra";
 import { PhraseyContentFormats, PhraseyZSchema } from "phrasey";
 import { z } from "zod";
-import { createPhraseyServerRoute } from "../route";
-import { HttpCodes } from "../utils";
+import { createPhraseyServerRoute } from "../route.js";
+import { HttpCodes } from "../utils.js";
 
 const payloadSchema = z.object({
     path: z.string(),

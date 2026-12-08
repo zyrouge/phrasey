@@ -1,5 +1,5 @@
 /* eslint-disable @typescript-eslint/no-empty-object-type */
-import { PhraseyServer } from ".";
+import { PhraseyServer } from "./index.js";
 
 export interface SocketEvents {
     "config-updated": {};

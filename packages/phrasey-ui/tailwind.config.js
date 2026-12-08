@@ -1,4 +1,4 @@
-const Colors = require("tailwindcss/colors");
+import Colors from "tailwindcss/colors";
 
 /** @type {import('tailwindcss').Config} */
 export default {

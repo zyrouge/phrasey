@@ -1,1 +1,1 @@
-export * from "./localeCodes";
+export * from "./localeCodes/index.js";

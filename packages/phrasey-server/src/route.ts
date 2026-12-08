@@ -1,4 +1,4 @@
-import { PhraseyServer } from ".";
+import { PhraseyServer } from "./index.js";
 
 export type PhraseyServerRoute = (server: PhraseyServer) => void;
 

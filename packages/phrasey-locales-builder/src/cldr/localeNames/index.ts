@@ -1,3 +1,3 @@
-export * from "./languages";
-export * from "./scripts";
-export * from "./territories";
+export * from "./languages.js";
+export * from "./scripts.js";
+export * from "./territories.js";

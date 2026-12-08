@@ -1,7 +1,7 @@
 import {
     PhraseyCldrCoreAvailableLocales,
     PhraseyCldrLocaleNamesLanguages,
-} from "../../cldr";
+} from "../../cldr/index.js";
 
 export interface PhraseyRawLocaleCodeType {
     code: string;

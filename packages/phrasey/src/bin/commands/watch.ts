@@ -1,10 +1,10 @@
 import { Command } from "commander";
-import { PhraseyWatcher } from "../../";
-import { log } from "../utils/log";
+import { PhraseyWatcher } from "../../index.js";
+import { log } from "../utils/log.js";
 import {
     PhraseyCliConfigOptionFlags,
     parsePhraseyCliConfigOptions,
-} from "../utils/parseConfigOptions";
+} from "../utils/parseConfigOptions.js";
 
 export const WatchCommand = new Command()
     .name("watch")

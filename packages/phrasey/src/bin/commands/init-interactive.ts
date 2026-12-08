@@ -1,6 +1,6 @@
 import { Command } from "commander";
 import enquirer, { Prompt } from "enquirer";
-import { writeFile } from "fs-extra";
+import fs from "fs-extra";
 import p from "path";
 import {
     PhraseyZConfigType,
@@ -9,8 +9,10 @@ import {
     PhraseyContentFormats,
     PhraseyTranslationStringFormats,
     PhraseySafeRun,
-} from "../..";
-import { log, pico } from "../utils/log";
+} from "../../index.js";
+import { log, pico } from "../utils/log.js";
+
+const { writeFile } = fs;
 
 interface InitInteractiveOptions {
     configFile: string;

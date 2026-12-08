@@ -1,6 +1,6 @@
-import { PhraseyCldrLocaleNamesScripts } from "../../../cldr";
-import { PhraseyLocaleCodeDetailsCodeType } from "../../../locale";
-import { PhraseyRawLocaleCodeType } from "../codes";
+import { PhraseyCldrLocaleNamesScripts } from "../../../cldr/index.js";
+import { PhraseyLocaleCodeDetailsCodeType } from "../../../locale.js";
+import { PhraseyRawLocaleCodeType } from "../codes.js";
 
 export class PhraseyLocaleCodesExtendedScriptCode {
     static async parse(

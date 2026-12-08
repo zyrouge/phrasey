@@ -1,7 +1,7 @@
 import { writeFile } from "fs/promises";
 import p from "path";
 import { PhraseyHooksHandler, PhraseyContentFormats } from "phrasey";
-import { PhraseyLocaleBuilder } from "./builder";
+import { PhraseyLocaleBuilder } from "./builder.js";
 
 class PhraseyLocaleBuilderOptionsError extends Error {
     constructor(option: string) {
@@ -34,4 +34,4 @@ const hooks: PhraseyHooksHandler = {
     },
 };
 
-export = hooks;
+export default hooks;

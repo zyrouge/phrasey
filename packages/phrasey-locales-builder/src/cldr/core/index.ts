@@ -1,1 +1,1 @@
-export * from "./availableLocales";
+export * from "./availableLocales.js";

@@ -1,10 +1,10 @@
-import { PhraseyConfig } from "./config";
-import { PhraseyError } from "./errors";
-import { PhraseyHooks } from "./hooks";
-import { PhraseyLocales } from "./locales";
-import { Phrasey } from "./phrasey";
-import { PhraseySchema } from "./schema";
-import { PhraseyTranslations } from "./translations";
+import { PhraseyConfig } from "./config.js";
+import { PhraseyError } from "./errors.js";
+import { PhraseyHooks } from "./hooks.js";
+import { PhraseyLocales } from "./locales.js";
+import { Phrasey } from "./phrasey.js";
+import { PhraseySchema } from "./schema.js";
+import { PhraseyTranslations } from "./translations.js";
 
 export interface PhraseyStateOptions {
     config?: PhraseyConfig;
