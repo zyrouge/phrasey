@@ -302,8 +302,7 @@ interface IsFormatInstalledFailResult {
 }
 
 type IsFormatInstalledResult =
-    | IsFormatInstalledSuccessResult
-    | IsFormatInstalledFailResult;
+    IsFormatInstalledSuccessResult | IsFormatInstalledFailResult;
 
 function isContentFormatInstalled(format: string): IsFormatInstalledResult {
     const packageName = PhraseyContentFormats.defaultPackages[format] ?? format;

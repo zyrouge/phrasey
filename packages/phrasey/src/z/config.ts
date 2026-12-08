@@ -19,7 +19,7 @@ export const PhraseyZConfigOutput = z.object({
 
 export const PhraseyZConfigHooksExpanded = z.object({
     path: z.string(),
-    options: z.record(z.any()).optional(),
+    options: z.record(z.string(), z.any()).optional(),
 });
 
 export const PhraseyZConfigHooks = z.object({

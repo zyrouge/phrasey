@@ -2,9 +2,7 @@ import fs from "fs/promises";
 import p from "path";
 
 export type PhraseyCldrModulesType =
-    | "cldr-core"
-    | "cldr-localenames-modern"
-    | "cldr-misc-modern";
+    "cldr-core" | "cldr-localenames-modern" | "cldr-misc-modern";
 
 export class PhraseyCldrJson {
     static cache = new Map<string, unknown>();

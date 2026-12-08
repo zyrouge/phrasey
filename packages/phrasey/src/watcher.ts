@@ -1,4 +1,4 @@
-import chokidar from "chokidar";
+import chokidar, { type FSWatcher } from "chokidar";
 import fs from "fs-extra";
 import { PhraseyBuilder, PhraseyBuilderOptions } from "./builder";
 import { PhraseyError } from "./errors";
@@ -38,10 +38,10 @@ export class PhraseyWatcher {
     phrasey: Phrasey;
     state: PhraseyState;
 
-    configWatcher?: chokidar.FSWatcher;
-    localesWatcher?: chokidar.FSWatcher;
-    schemaWatcher?: chokidar.FSWatcher;
-    translationsWatcher?: chokidar.FSWatcher;
+    configWatcher?: FSWatcher;
+    localesWatcher?: FSWatcher;
+    schemaWatcher?: FSWatcher;
+    translationsWatcher?: FSWatcher;
 
     constructor(public options: PhraseyWatcherOptions) {
         this.phrasey = new Phrasey(this.options.phrasey);
@@ -353,7 +353,17 @@ export class PhraseyWatcher {
         const watcher = chokidar.watch(path, {
             ignoreInitial: true,
         });
-        watcher.on("all", listener);
+        watcher.on("all", (eventName, path, stats) => {
+            if (
+                eventName === "all" ||
+                eventName === "ready" ||
+                eventName === "raw" ||
+                eventName === "error"
+            ) {
+                return;
+            }
+            listener(eventName, path, stats);
+        });
         return watcher;
     }
 }

@@ -2,8 +2,7 @@ import { PhraseyCldrJson } from "../json";
 import { PhraseyCldrLocaleBaseType } from "../localeBase";
 
 export type PhraseyCldrMiscLayoutCharacterOrderType =
-    | "left-to-right"
-    | "right-to-left";
+    "left-to-right" | "right-to-left";
 
 export type PhraseyCldrMiscLayoutLineOrderType = "top-to-bottom";
 

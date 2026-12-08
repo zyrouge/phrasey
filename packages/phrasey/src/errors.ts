@@ -41,7 +41,7 @@ export class PhraseyValidationError extends Error {
     }
 
     get formattedErrors() {
-        return PhraseyTreeLike.build(this.zodError.errors, {
+        return PhraseyTreeLike.build(this.zodError.issues, {
             map: (x) => `Invalid field "${x.path.join(".")}" (${x.message})`,
         });
     }

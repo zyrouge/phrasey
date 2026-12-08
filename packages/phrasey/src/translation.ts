@@ -26,8 +26,7 @@ export interface PhraseyTranslationStringUnset {
 }
 
 export type PhraseyTranslationStringValue =
-    | PhraseyTranslationStringSet
-    | PhraseyTranslationStringUnset;
+    PhraseyTranslationStringSet | PhraseyTranslationStringUnset;
 
 export type PhraseyTranslationState =
     | PhraseyTranslationStringSet["state"]
@@ -247,8 +246,7 @@ export interface PhraseyTranslationStatsJsonExtendedState {
 }
 
 export type PhraseyTranslationStatsJsonBuildable =
-    | { status: true }
-    | { status: false; reason: string };
+    { status: true } | { status: false; reason: string };
 
 export interface PhraseyTranslationStatsJson {
     set: PhraseyTranslationStatsJsonExtendedState;

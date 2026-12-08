@@ -1,14 +1,14 @@
 import { readFile } from "fs-extra";
-import { ZodTypeDef, z } from "zod";
+import { z } from "zod";
 import { PhraseyContentFormatter } from "./contentFormats";
 import { PhraseyValidationError } from "./errors";
 import { PhraseyResult, PhraseySafeRun, PhraseySafeRunAsync } from "./result";
 
 export class PhraseyTransformer {
-    static async transform<Output, Def extends ZodTypeDef, Input>(
+    static async transform<Output, Input>(
         path: string,
         formatter: PhraseyContentFormatter,
-        schema: z.ZodType<Output, Def, Input>,
+        schema: z.ZodType<Output, Input>,
     ): Promise<PhraseyResult<Output, Error>> {
         const content = await PhraseySafeRunAsync(
             async () => await readFile(path, { encoding: "utf-8" }),

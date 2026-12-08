@@ -9,8 +9,7 @@ export interface PhraseyResultError<E> {
 }
 
 export type PhraseyResult<V, E> =
-    | PhraseyResultSuccess<V>
-    | PhraseyResultError<E>;
+    PhraseyResultSuccess<V> | PhraseyResultError<E>;
 
 export const PhraseySafeRun = <T>(fn: () => T): PhraseyResult<T, Error> => {
     try {
