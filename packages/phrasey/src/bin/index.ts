@@ -1,13 +1,13 @@
 #! /usr/bin/env node
 import { program } from "commander";
-import { PhraseyVersion } from "..";
+import { PhraseyVersion } from "../index.js";
 import {
     BuildCommand,
     InitCommand,
     InitInteractiveCommand,
     SummaryCommand,
     WatchCommand,
-} from "./commands";
+} from "./commands/index.js";
 
 program
     .name("phrasey")

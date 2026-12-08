@@ -1,5 +1,5 @@
-import { PhraseyCldrJson } from "../json";
-import { PhraseyCldrLocaleBaseType } from "../localeBase";
+import { PhraseyCldrJson } from "../json.js";
+import { PhraseyCldrLocaleBaseType } from "../localeBase.js";
 
 export type PhraseyCldrLocaleNamesTerritoriesType<Code extends string> =
     PhraseyCldrLocaleBaseType<
@@ -16,7 +16,7 @@ export class PhraseyCldrLocaleNamesTerritories {
         code: string,
     ): Promise<PhraseyCldrLocaleNamesTerritoriesType<string>> {
         return PhraseyCldrJson.parse(
-            "cldr-localenames-modern",
+            "cldr-localenames-full",
             `main/${code}/territories.json`,
         );
     }

@@ -1,9 +1,9 @@
-const p = require("path");
-const { PhraseyServer } = require("../dist");
-const { PhraseyLogger } = require("phrasey");
+import p from "node:path";
+import { PhraseyLogger } from "phrasey";
+import { PhraseyServer } from "../dist/index.js";
 
 const start = async () => {
-    const exampleDir = p.resolve(__dirname, "../../../example");
+    const exampleDir = p.resolve(import.meta.dirname, "../../../example");
     const exampleConfig = p.join(exampleDir, "config.yaml");
 
     await PhraseyServer.start({

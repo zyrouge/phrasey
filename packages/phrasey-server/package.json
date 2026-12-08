@@ -14,10 +14,10 @@
     "author": "Zyrouge",
     "license": "MIT",
     "dependencies": {
-        "@hapi/hapi": "^21.3.12",
-        "fs-extra": "^11.2.0",
-        "socket.io": "^4.8.1",
-        "zod": "^3.24.1"
+        "@hapi/hapi": "^21.4.14",
+        "fs-extra": "^11.4.1",
+        "socket.io": "^4.8.4",
+        "zod": "^4.6.7"
     },
     "peerDependencies": {
         "phrasey": "2.x"
@@ -27,8 +27,9 @@
         "@zyrouge/phrasey-locales": "*",
         "@zyrouge/phrasey-yaml": "*",
         "phrasey": "*",
-        "rimraf": "^6.0.1",
-        "tsx": "^4.19.2",
-        "typescript": "^5.7.2"
-    }
+        "rimraf": "^6.1.4",
+        "tsx": "^4.23.15",
+        "typescript": "^6.0.3"
+    },
+    "type": "module"
 }

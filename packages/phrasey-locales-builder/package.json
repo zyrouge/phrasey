@@ -14,13 +14,16 @@
     "license": "MIT",
     "dependencies": {
         "@zyrouge/phrasey-locales-shared": "*",
-        "cldr-core": "^46.0.0",
-        "cldr-localenames-modern": "^45.0.0",
-        "cldr-misc-modern": "^45.0.0"
+        "cldr-core": "^49.0.0",
+        "cldr-localenames-full": "^49.0.0",
+        "cldr-misc-full": "^49.0.0"
     },
     "devDependencies": {
-        "rimraf": "^6.0.1",
+        "@types/node": "^26.6.11",
+        "phrasey": "*",
+        "rimraf": "^6.1.4",
         "ts-node": "^10.9.2",
-        "typescript": "^5.7.2"
-    }
+        "typescript": "^6.0.3"
+    },
+    "type": "module"
 }

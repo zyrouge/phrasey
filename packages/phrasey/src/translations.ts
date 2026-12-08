@@ -1,12 +1,12 @@
-import { PhraseyContentFormatter } from "./contentFormats";
-import { PhraseyError } from "./errors";
-import { PhraseyLocales } from "./locales";
-import { PhraseyResult } from "./result";
-import { PhraseySchema } from "./schema";
+import { PhraseyContentFormatter } from "./contentFormats.js";
+import { PhraseyError } from "./errors.js";
+import { PhraseyLocales } from "./locales.js";
+import { PhraseyResult } from "./result.js";
+import { PhraseySchema } from "./schema.js";
 import {
     PhraseyTranslation,
     PhraseyTranslationStringValue,
-} from "./translation";
+} from "./translation.js";
 
 export class PhraseyTranslations {
     translations = new Map<string, PhraseyTranslation>();

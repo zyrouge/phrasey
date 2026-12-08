@@ -1,6 +1,6 @@
-import { PhraseyCldrLocaleNamesLanguages } from "../../../cldr";
-import { PhraseyLocaleCodeDetailsCodeType } from "../../../locale";
-import { PhraseyRawLocaleCodeType } from "../codes";
+import { PhraseyCldrLocaleNamesLanguages } from "../../../cldr/index.js";
+import { PhraseyLocaleCodeDetailsCodeType } from "../../../locale.js";
+import { PhraseyRawLocaleCodeType } from "../codes.js";
 
 export class PhraseyLocaleCodesExtendedLanguage {
     static async parse(
@@ -18,6 +18,8 @@ export class PhraseyLocaleCodesExtendedLanguage {
 
     static async parseDisplay(code: string, language: string): Promise<string> {
         const data = await PhraseyCldrLocaleNamesLanguages.parse(code);
-        return data.main[code]!.localeDisplayNames.languages[language]!;
+        return (
+            data.main[code]!.localeDisplayNames.languages[language] ?? language
+        );
     }
 }

@@ -1,6 +1,6 @@
 import pico from "picocolors";
 import { inspect } from "util";
-import { PhraseyTreeLike } from "./utils";
+import { PhraseyTreeLike } from "./utils.js";
 
 export interface PhraseyLoggerOptions {
     tag?: string;

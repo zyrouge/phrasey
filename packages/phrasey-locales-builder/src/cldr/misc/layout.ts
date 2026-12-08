@@ -1,9 +1,8 @@
-import { PhraseyCldrJson } from "../json";
-import { PhraseyCldrLocaleBaseType } from "../localeBase";
+import { PhraseyCldrJson } from "../json.js";
+import { PhraseyCldrLocaleBaseType } from "../localeBase.js";
 
 export type PhraseyCldrMiscLayoutCharacterOrderType =
-    | "left-to-right"
-    | "right-to-left";
+    "left-to-right" | "right-to-left";
 
 export type PhraseyCldrMiscLayoutLineOrderType = "top-to-bottom";
 
@@ -25,7 +24,7 @@ export class PhraseyCldrMiscLayout {
         code: string,
     ): Promise<PhraseyCldrMiscLayoutType<string>> {
         return PhraseyCldrJson.parse(
-            "cldr-misc-modern",
+            "cldr-misc-full",
             `main/${code}/layout.json`,
         );
     }

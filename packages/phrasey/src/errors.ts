@@ -1,5 +1,5 @@
 import { ZodError } from "zod";
-import { PhraseyTreeLike } from "./utils";
+import { PhraseyTreeLike } from "./utils.js";
 
 export class PhraseyError extends Error {
     constructor(message: string, options?: ErrorOptions) {
@@ -41,7 +41,7 @@ export class PhraseyValidationError extends Error {
     }
 
     get formattedErrors() {
-        return PhraseyTreeLike.build(this.zodError.errors, {
+        return PhraseyTreeLike.build(this.zodError.issues, {
             map: (x) => `Invalid field "${x.path.join(".")}" (${x.message})`,
         });
     }

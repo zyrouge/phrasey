@@ -7,13 +7,13 @@ import {
     PhraseyWatcher,
 } from "phrasey";
 import { Server as SocketServer } from "socket.io";
-import { configGetRoute } from "./routes/configGet";
-import { configUpdateRoute } from "./routes/configUpdate";
-import { schemaGetRoute } from "./routes/schemaGet";
-import { schemaUpdateRoute } from "./routes/schemaUpdate";
-import { translationFilePathsRoute } from "./routes/translationFilePaths";
-import { translationUpdateRoute } from "./routes/translationUpdate";
-import { emitSocketEvent } from "./socket";
+import { configGetRoute } from "./routes/configGet.js";
+import { configUpdateRoute } from "./routes/configUpdate.js";
+import { schemaGetRoute } from "./routes/schemaGet.js";
+import { schemaUpdateRoute } from "./routes/schemaUpdate.js";
+import { translationFilePathsRoute } from "./routes/translationFilePaths.js";
+import { translationUpdateRoute } from "./routes/translationUpdate.js";
+import { emitSocketEvent } from "./socket.js";
 
 export interface PhraseyServerOptions {
     phrasey: Exclude<PhraseyOptions, "source">;

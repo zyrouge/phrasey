@@ -1,6 +1,6 @@
-import { PhraseyCldrLocaleNamesTerritories } from "../../../cldr";
-import { PhraseyLocaleCodeDetailsCodeType } from "../../../locale";
-import { PhraseyRawLocaleCodeType } from "../codes";
+import { PhraseyCldrLocaleNamesTerritories } from "../../../cldr/index.js";
+import { PhraseyLocaleCodeDetailsCodeType } from "../../../locale.js";
+import { PhraseyRawLocaleCodeType } from "../codes.js";
 
 export class PhraseyLocaleCodesExtendedTerritory {
     static async parse(
@@ -22,6 +22,9 @@ export class PhraseyLocaleCodesExtendedTerritory {
         territory: string,
     ): Promise<string> {
         const data = await PhraseyCldrLocaleNamesTerritories.parse(code);
-        return data.main[code]!.localeDisplayNames.territories[territory]!;
+        return (
+            data.main[code]!.localeDisplayNames.territories[territory] ??
+            territory
+        );
     }
 }

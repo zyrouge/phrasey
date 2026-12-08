@@ -5,7 +5,7 @@
         "packages/*"
     ],
     "scripts": {
-        "build": "yarn workspaces foreach -A run build",
+        "build": "yarn workspaces foreach -A --topological-dev run build",
         "lint": "eslint . && prettier . --config ./.prettierrc --check",
         "phrasey-cli": "yarn workspace phrasey tsx ./src/bin/index.ts",
         "docs:base:dev": "vitepress dev docs",
@@ -15,16 +15,24 @@
         "docs:deploy": "gh workflow run docs.yml"
     },
     "devDependencies": {
-        "@trivago/prettier-plugin-sort-imports": "^5.2.0",
-        "eslint": "^9.16.0",
-        "prettier": "^3.4.2",
-        "rimraf": "^6.0.1",
-        "tsx": "^4.19.2",
-        "typedoc": "^0.27.4",
-        "vitepress": "^1.5.0"
+        "@trivago/prettier-plugin-sort-imports": "^6.0.3",
+        "@types/node": "^26.6.11",
+        "eslint": "^10.16.0",
+        "prettier": "^3.10.2",
+        "rimraf": "^6.1.4",
+        "tsx": "^4.23.15",
+        "typedoc": "patch:typedoc@npm%3A0.28.20#~/.yarn/patches/typedoc-npm-0.28.20-92d0a89709.patch",
+        "typescript": "^6.0.3",
+        "vitepress": "^1.6.4"
     },
     "dependencies": {
-        "@eslint/js": "^9.16.0",
-        "typescript-eslint": "^8.18.0"
-    }
+        "@eslint/js": "^10.0.1",
+        "typescript-eslint": "^8.74.0"
+    },
+    "resolutions": {
+        "minimatch": "11.0.11",
+        "tar": "8.1.5",
+        "vite@npm:^5.4.14": "7.3.8"
+    },
+    "packageManager": "yarn@4.19.0"
 }

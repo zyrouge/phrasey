@@ -1,13 +1,13 @@
 import p from "path";
-import { PhraseyContentFormatter } from "./contentFormats";
-import { PhraseyError } from "./errors";
-import { PhraseyLocaleType, PhraseyLocales } from "./locales";
-import { PhraseyResult } from "./result";
-import { PhraseySchema } from "./schema";
-import { PhraseyTransformer } from "./transformer";
-import { PhraseyTranslationStringFormatter } from "./translationStringFormat";
-import { PhraseyUtils } from "./utils";
-import { PhraseyZSchemaKeyType, PhraseyZTranslation } from "./z";
+import { PhraseyContentFormatter } from "./contentFormats.js";
+import { PhraseyError } from "./errors.js";
+import { PhraseyLocaleType, PhraseyLocales } from "./locales.js";
+import { PhraseyResult } from "./result.js";
+import { PhraseySchema } from "./schema.js";
+import { PhraseyTransformer } from "./transformer.js";
+import { PhraseyTranslationStringFormatter } from "./translationStringFormat.js";
+import { PhraseyUtils } from "./utils.js";
+import { PhraseyZSchemaKeyType, PhraseyZTranslation } from "./z/index.js";
 
 export interface PhraseyTranslationStringPart {
     type: "string" | "parameter";
@@ -26,8 +26,7 @@ export interface PhraseyTranslationStringUnset {
 }
 
 export type PhraseyTranslationStringValue =
-    | PhraseyTranslationStringSet
-    | PhraseyTranslationStringUnset;
+    PhraseyTranslationStringSet | PhraseyTranslationStringUnset;
 
 export type PhraseyTranslationState =
     | PhraseyTranslationStringSet["state"]
@@ -247,8 +246,7 @@ export interface PhraseyTranslationStatsJsonExtendedState {
 }
 
 export type PhraseyTranslationStatsJsonBuildable =
-    | { status: true }
-    | { status: false; reason: string };
+    { status: true } | { status: false; reason: string };
 
 export interface PhraseyTranslationStatsJson {
     set: PhraseyTranslationStatsJsonExtendedState;

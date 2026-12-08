@@ -1,4 +1,4 @@
-import { createPhraseyServerRoute } from "../route";
+import { createPhraseyServerRoute } from "../route.js";
 
 export const configGetRoute = createPhraseyServerRoute((server) => {
     server.server.route({
