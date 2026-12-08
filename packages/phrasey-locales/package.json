@@ -9,8 +9,7 @@
     "scripts": {
         "build:data": "node scripts/generate-data.js",
         "prebuild": "npm run build:data",
-        "build": "rimraf ./dist && tsc",
-        "postbuild": "node scripts/copy-data.js"
+        "build": "rimraf ./dist && tsc && node scripts/copy-data.js"
     },
     "author": "Zyrouge",
     "license": "MIT",
@@ -23,5 +22,6 @@
     },
     "dependencies": {
         "@zyrouge/phrasey-locales-shared": "*"
-    }
+    },
+    "type": "module"
 }

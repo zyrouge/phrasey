@@ -2276,10 +2276,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@zyrouge/phrasey-json@npm:*, @zyrouge/phrasey-json@workspace:packages/phrasey-json":
+"@zyrouge/phrasey-json@workspace:packages/phrasey-json":
   version: 0.0.0-use.local
   resolution: "@zyrouge/phrasey-json@workspace:packages/phrasey-json"
   dependencies:
+    phrasey: "npm:*"
     rimraf: "npm:^6.1.4"
     typescript: "npm:^6.0.3"
   languageName: unknown
@@ -2294,6 +2295,7 @@ __metadata:
     cldr-core: "npm:^45.0.0"
     cldr-localenames-modern: "npm:^45.0.0"
     cldr-misc-modern: "npm:^45.0.0"
+    phrasey: "npm:*"
     rimraf: "npm:^6.1.4"
     ts-node: "npm:^10.9.2"
     typescript: "npm:^6.0.3"
@@ -2327,6 +2329,7 @@ __metadata:
   resolution: "@zyrouge/phrasey-toml@workspace:packages/phrasey-toml"
   dependencies:
     "@iarna/toml": "npm:^2.2.5"
+    phrasey: "npm:*"
     rimraf: "npm:^6.1.4"
     typescript: "npm:^6.0.3"
   languageName: unknown
@@ -2336,6 +2339,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@zyrouge/phrasey-xml@workspace:packages/phrasey-xml"
   dependencies:
+    phrasey: "npm:*"
     rimraf: "npm:^6.1.4"
     typescript: "npm:^6.0.3"
     xml-js: "npm:^1.6.11"
@@ -2346,6 +2350,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@zyrouge/phrasey-yaml@workspace:packages/phrasey-yaml"
   dependencies:
+    phrasey: "npm:*"
     rimraf: "npm:^6.1.4"
     typescript: "npm:^6.0.3"
     yaml: "npm:^2.9.1"
@@ -2677,12 +2682,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"chokidar@npm:^4.0.3":
-  version: 4.0.3
-  resolution: "chokidar@npm:4.0.3"
+"chokidar@npm:^6.0.0":
+  version: 6.0.0
+  resolution: "chokidar@npm:6.0.0"
   dependencies:
-    readdirp: "npm:^4.0.1"
-  checksum: 10c0/a58b9df05bb452f7d105d9e7229ac82fa873741c0c40ddcc7bb82f8a909fbe3f7814c9ebe9bc9a2bef9b737c0ec6e2d699d179048ef06ad3ec46315df0ebe6ad
+    readdirp: "npm:^5.1.1"
+  checksum: 10c0/75651391e81b0cf7efa8ec373b68afaf1ad13283e8cae01737976bd0ff72fcb5afac75942ac3c07393d414269737229eb7648d74d32a1373764ecd0711b626b9
   languageName: node
   linkType: hard
 
@@ -2718,10 +2723,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"commander@npm:^14.0.3":
-  version: 14.0.3
-  resolution: "commander@npm:14.0.3"
-  checksum: 10c0/755652564bbf56ff2ff083313912b326450d3f8d8c85f4b71416539c9a05c3c67dbd206821ca72635bf6b160e2afdefcb458e86b317827d5cb333b69ce7f1a24
+"commander@npm:^15.1.0":
+  version: 15.1.0
+  resolution: "commander@npm:15.1.0"
+  checksum: 10c0/dd1013291d3e8779c726313616fa23174abc962182d0894ac73017c55d8b1ffe4a72401d91a1173974050536576896dc5279db07d37f929dbad469a16a12c54e
   languageName: node
   linkType: hard
 
@@ -4249,11 +4254,9 @@ __metadata:
   dependencies:
     "@types/fs-extra": "npm:^11.0.4"
     "@types/node": "npm:^26.6.11"
-    "@zyrouge/phrasey-json": "npm:*"
     "@zyrouge/phrasey-locales-shared": "npm:*"
-    "@zyrouge/phrasey-yaml": "npm:*"
-    chokidar: "npm:^4.0.3"
-    commander: "npm:^14.0.3"
+    chokidar: "npm:^6.0.0"
+    commander: "npm:^15.1.0"
     enquirer: "npm:^2.4.1"
     fast-glob: "npm:^3.3.3"
     fs-extra: "npm:^11.4.1"
@@ -4517,10 +4520,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"readdirp@npm:^4.0.1":
-  version: 4.1.2
-  resolution: "readdirp@npm:4.1.2"
-  checksum: 10c0/60a14f7619dec48c9c850255cd523e2717001b0e179dc7037cfa0895da7b9e9ab07532d324bfb118d73a710887d1e35f79c495fa91582784493e085d18c72c62
+"readdirp@npm:^5.1.1":
+  version: 5.1.1
+  resolution: "readdirp@npm:5.1.1"
+  checksum: 10c0/5e99755684b9104761e48801828f4d2614efa33b1698629929c5985184dc63a7f8233c827832c40dc7be16b00cc871d303cf9de396d2fb74b9465ee2aa2424a1
   languageName: node
   linkType: hard
 

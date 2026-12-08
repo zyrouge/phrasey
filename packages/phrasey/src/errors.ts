@@ -1,5 +1,5 @@
 import { ZodError } from "zod";
-import { PhraseyTreeLike } from "./utils";
+import { PhraseyTreeLike } from "./utils.js";
 
 export class PhraseyError extends Error {
     constructor(message: string, options?: ErrorOptions) {

@@ -1,8 +1,14 @@
-import { readFile } from "fs-extra";
+import fs from "fs-extra";
 import { z } from "zod";
-import { PhraseyContentFormatter } from "./contentFormats";
-import { PhraseyValidationError } from "./errors";
-import { PhraseyResult, PhraseySafeRun, PhraseySafeRunAsync } from "./result";
+import { PhraseyContentFormatter } from "./contentFormats.js";
+import { PhraseyValidationError } from "./errors.js";
+import {
+    PhraseyResult,
+    PhraseySafeRun,
+    PhraseySafeRunAsync,
+} from "./result.js";
+
+const { readFile } = fs;
 
 export class PhraseyTransformer {
     static async transform<Output, Input>(

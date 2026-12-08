@@ -1,10 +1,10 @@
 import { Command } from "commander";
-import { PhraseyBuilder } from "../../";
-import { log } from "../utils/log";
+import { PhraseyBuilder } from "../../index.js";
+import { log } from "../utils/log.js";
 import {
     PhraseyCliConfigOptionFlags,
     parsePhraseyCliConfigOptions,
-} from "../utils/parseConfigOptions";
+} from "../utils/parseConfigOptions.js";
 
 export const BuildCommand = new Command()
     .name("build")

@@ -1,8 +1,8 @@
-import { PhraseyLocaleCodeDetailsType } from "../../../locale";
-import { PhraseyRawLocaleCodeType } from "../codes";
-import { PhraseyLocaleCodesExtendedLanguage } from "./language";
-import { PhraseyLocaleCodesExtendedScriptCode } from "./script";
-import { PhraseyLocaleCodesExtendedTerritory } from "./territory";
+import { PhraseyLocaleCodeDetailsType } from "../../../locale.js";
+import { PhraseyRawLocaleCodeType } from "../codes.js";
+import { PhraseyLocaleCodesExtendedLanguage } from "./language.js";
+import { PhraseyLocaleCodesExtendedScriptCode } from "./script.js";
+import { PhraseyLocaleCodesExtendedTerritory } from "./territory.js";
 
 export class PhraseyLocaleCodesDetails {
     static async parse(

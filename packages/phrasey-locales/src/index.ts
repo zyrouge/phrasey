@@ -1,6 +1,8 @@
 import { PhraseyLocaleType } from "@zyrouge/phrasey-locales-shared";
+import { createRequire } from "node:module";
 
-// eslint-disable-next-line @typescript-eslint/no-require-imports
+const require = createRequire(import.meta.url);
+
 export const PhraseyDefaultLocales: PhraseyLocaleType[] = require("./data.json");
 
 export * from "@zyrouge/phrasey-locales-shared";

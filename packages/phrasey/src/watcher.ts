@@ -1,11 +1,11 @@
 import chokidar, { type FSWatcher } from "chokidar";
 import fs from "fs-extra";
-import { PhraseyBuilder, PhraseyBuilderOptions } from "./builder";
-import { PhraseyError } from "./errors";
-import { Phrasey, PhraseyOptions } from "./phrasey";
-import { PhraseyState } from "./state";
-import { PhraseyTranslations } from "./translations";
-import { PhraseyUtils } from "./utils";
+import { PhraseyBuilder, PhraseyBuilderOptions } from "./builder.js";
+import { PhraseyError } from "./errors.js";
+import { Phrasey, PhraseyOptions } from "./phrasey.js";
+import { PhraseyState } from "./state.js";
+import { PhraseyTranslations } from "./translations.js";
+import { PhraseyUtils } from "./utils.js";
 
 export interface PhraseyWatcherOptions {
     phrasey: PhraseyOptions;

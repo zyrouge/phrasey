@@ -1,25 +1,27 @@
 import FastGlob from "fast-glob";
-import { ensureFile, writeFile } from "fs-extra";
-import { PhraseyConfig } from "./config";
+import fs from "fs-extra";
+import { PhraseyConfig } from "./config.js";
 import {
     PhraseyContentFormatter,
     PhraseyContentFormats,
-} from "./contentFormats";
-import { PhraseyError } from "./errors";
-import { PhraseyHooks } from "./hooks";
-import { PhraseyLocales } from "./locales";
-import { Phrasey, PhraseyOptions } from "./phrasey";
-import { PhraseyResult, PhraseySafeRun } from "./result";
-import { PhraseySchema } from "./schema";
-import { PhraseyState } from "./state";
-import { PhraseySummary } from "./summary";
-import { PhraseyTranslation } from "./translation";
+} from "./contentFormats.js";
+import { PhraseyError } from "./errors.js";
+import { PhraseyHooks } from "./hooks.js";
+import { PhraseyLocales } from "./locales.js";
+import { Phrasey, PhraseyOptions } from "./phrasey.js";
+import { PhraseyResult, PhraseySafeRun } from "./result.js";
+import { PhraseySchema } from "./schema.js";
+import { PhraseyState } from "./state.js";
+import { PhraseySummary } from "./summary.js";
+import { PhraseyTranslation } from "./translation.js";
 import {
     PhraseyTranslationStringFormats,
     PhraseyTranslationStringFormatter,
-} from "./translationStringFormat";
-import { PhraseyTranslations } from "./translations";
-import { PhraseyBuildablePipeline, PhraseyUtils } from "./utils";
+} from "./translationStringFormat.js";
+import { PhraseyTranslations } from "./translations.js";
+import { PhraseyBuildablePipeline, PhraseyUtils } from "./utils.js";
+
+const { ensureFile, writeFile } = fs;
 
 export interface PhraseyBuilderOptions {
     config: {

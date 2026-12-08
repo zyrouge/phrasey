@@ -12,10 +12,12 @@
     "author": "Zyrouge",
     "license": "MIT",
     "devDependencies": {
+        "phrasey": "*",
         "rimraf": "^6.1.4",
         "typescript": "^6.0.3"
     },
     "dependencies": {
         "xml-js": "^1.6.11"
-    }
+    },
+    "type": "module"
 }

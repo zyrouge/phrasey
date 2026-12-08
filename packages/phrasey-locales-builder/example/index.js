@@ -1,4 +1,4 @@
-const { PhraseyLocaleBuilder } = require("../dist");
+import { PhraseyLocaleBuilder } from "../dist/index.js";
 
 const start = async () => {
     const codes = await PhraseyLocaleBuilder.build({

@@ -1,9 +1,12 @@
+import { createRequire } from "node:module";
 /* eslint-disable @typescript-eslint/no-empty-object-type */
-import { PhraseyError } from "./errors";
-import { PhraseyLogger } from "./logger";
-import { Phrasey } from "./phrasey";
-import { PhraseyResult } from "./result";
-import { PhraseyState } from "./state";
+import { PhraseyError } from "./errors.js";
+import { PhraseyLogger } from "./logger.js";
+import { Phrasey } from "./phrasey.js";
+import { PhraseyResult } from "./result.js";
+import { PhraseyState } from "./state.js";
+
+const require = createRequire(import.meta.url);
 
 export type PhraseyHooksContext<T extends {}> = {
     phrasey: Phrasey;
@@ -73,8 +76,8 @@ export class PhraseyHooks {
         options: Record<string, any>,
     ): PhraseyResult<true, Error> {
         try {
-            // eslint-disable-next-line @typescript-eslint/no-require-imports
-            const handler: PhraseyHooksHandler = require(path);
+            const imported = require(path);
+            const handler: PhraseyHooksHandler = imported?.default ?? imported;
             this.addHandler({ path, options, handler });
             return { success: true, data: true };
         } catch (error) {

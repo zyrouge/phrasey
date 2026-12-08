@@ -1,7 +1,9 @@
-import { PhraseyError } from "./errors";
-import { PhraseyResult } from "./result";
+import { createRequire } from "node:module";
+import { PhraseyError } from "./errors.js";
+import { PhraseyResult } from "./result.js";
 
-// eslint-disable-next-line @typescript-eslint/no-require-imports
+const require = createRequire(import.meta.url);
+
 const { version } = require("../package.json");
 
 export const PhraseyVersion = version;
@@ -50,7 +52,6 @@ export const PhraseyTreeLike = {
 
 export const PhraseySafeResolvePackage = (packageName: string) => {
     try {
-        // eslint-disable-next-line @typescript-eslint/no-require-imports
         return require(packageName);
         // eslint-disable-next-line @typescript-eslint/no-unused-vars
     } catch (_) {
