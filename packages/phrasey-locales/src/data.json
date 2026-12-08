@@ -31,11 +31,28 @@
         "direction": "ltr"
     },
     {
+        "display": "Akan",
+        "native": "Akan",
+        "code": "ak",
+        "details": {
+            "language": {
+                "display": "Akan",
+                "native": "Akan",
+                "code": "ak"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
         "display": "Amharic",
         "native": "አማርኛ",
         "code": "am",
         "details": {
-            "language": { "display": "Amharic", "native": "አማርኛ", "code": "am" }
+            "language": {
+                "display": "Amharic",
+                "native": "አማርኛ",
+                "code": "am"
+            }
         },
         "direction": "ltr"
     },
@@ -134,7 +151,11 @@
                 "native": "العربية",
                 "code": "ar"
             },
-            "territory": { "display": "Egypt", "native": "مصر", "code": "EG" }
+            "territory": {
+                "display": "Egypt",
+                "native": "مصر",
+                "code": "EG"
+            }
         },
         "direction": "rtl"
     },
@@ -202,7 +223,11 @@
                 "native": "العربية",
                 "code": "ar"
             },
-            "territory": { "display": "Iraq", "native": "العراق", "code": "IQ" }
+            "territory": {
+                "display": "Iraq",
+                "native": "العراق",
+                "code": "IQ"
+            }
         },
         "direction": "rtl"
     },
@@ -288,7 +313,11 @@
                 "native": "العربية",
                 "code": "ar"
             },
-            "territory": { "display": "Libya", "native": "ليبيا", "code": "LY" }
+            "territory": {
+                "display": "Libya",
+                "native": "ليبيا",
+                "code": "LY"
+            }
         },
         "direction": "rtl"
     },
@@ -338,7 +367,11 @@
                 "native": "العربية",
                 "code": "ar"
             },
-            "territory": { "display": "Oman", "native": "عُمان", "code": "OM" }
+            "territory": {
+                "display": "Oman",
+                "native": "عُمان",
+                "code": "OM"
+            }
         },
         "direction": "rtl"
     },
@@ -370,7 +403,11 @@
                 "native": "العربية",
                 "code": "ar"
             },
-            "territory": { "display": "Qatar", "native": "قطر", "code": "QA" }
+            "territory": {
+                "display": "Qatar",
+                "native": "قطر",
+                "code": "QA"
+            }
         },
         "direction": "rtl"
     },
@@ -456,7 +493,11 @@
                 "native": "العربية",
                 "code": "ar"
             },
-            "territory": { "display": "Syria", "native": "سوريا", "code": "SY" }
+            "territory": {
+                "display": "Syria",
+                "native": "سوريا",
+                "code": "SY"
+            }
         },
         "direction": "rtl"
     },
@@ -470,7 +511,11 @@
                 "native": "العربية",
                 "code": "ar"
             },
-            "territory": { "display": "Chad", "native": "تشاد", "code": "TD" }
+            "territory": {
+                "display": "Chad",
+                "native": "تشاد",
+                "code": "TD"
+            }
         },
         "direction": "rtl"
     },
@@ -502,7 +547,11 @@
                 "native": "العربية",
                 "code": "ar"
             },
-            "territory": { "display": "Yemen", "native": "اليمن", "code": "YE" }
+            "territory": {
+                "display": "Yemen",
+                "native": "اليمن",
+                "code": "YE"
+            }
         },
         "direction": "rtl"
     },
@@ -533,6 +582,24 @@
         "direction": "ltr"
     },
     {
+        "display": "Azerbaijani (Cyrillic)",
+        "native": "азәрбајҹан (Кирил)",
+        "code": "az-Cyrl",
+        "details": {
+            "language": {
+                "display": "Azerbaijani",
+                "native": "азәрбајҹан",
+                "code": "az"
+            },
+            "script": {
+                "display": "Cyrillic",
+                "native": "Кирил",
+                "code": "Cyrl"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
         "display": "Azerbaijani (Latin)",
         "native": "azərbaycan (latın)",
         "code": "az-Latn",
@@ -542,7 +609,29 @@
                 "native": "azərbaycan",
                 "code": "az"
             },
-            "script": { "display": "Latin", "native": "latın", "code": "Latn" }
+            "script": {
+                "display": "Latin",
+                "native": "latın",
+                "code": "Latn"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "Baluchi (Latin)",
+        "native": "Balóchi (Látin Engrézi (Látin) Engrézi (Látin, Amrikáay Tepákén Están) syáhag: Látini)",
+        "code": "bal-Latn",
+        "details": {
+            "language": {
+                "display": "Baluchi",
+                "native": "Balóchi",
+                "code": "bal"
+            },
+            "script": {
+                "display": "Latin",
+                "native": "Látin Engrézi (Látin) Engrézi (Látin, Amrikáay Tepákén Están) syáhag: Látini",
+                "code": "Latn"
+            }
         },
         "direction": "ltr"
     },
@@ -590,7 +679,11 @@
         "native": "বাংলা",
         "code": "bn",
         "details": {
-            "language": { "display": "Bangla", "native": "বাংলা", "code": "bn" }
+            "language": {
+                "display": "Bangla",
+                "native": "বাংলা",
+                "code": "bn"
+            }
         },
         "direction": "ltr"
     },
@@ -604,7 +697,11 @@
                 "native": "বাংলা",
                 "code": "bn"
             },
-            "territory": { "display": "India", "native": "ভারত", "code": "IN" }
+            "territory": {
+                "display": "India",
+                "native": "ভারত",
+                "code": "IN"
+            }
         },
         "direction": "ltr"
     },
@@ -617,6 +714,24 @@
                 "display": "Bosnian",
                 "native": "bosanski",
                 "code": "bs"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "Bosnian (Cyrillic)",
+        "native": "босански (ћирилица)",
+        "code": "bs-Cyrl",
+        "details": {
+            "language": {
+                "display": "Bosnian",
+                "native": "босански",
+                "code": "bs"
+            },
+            "script": {
+                "display": "Cyrillic",
+                "native": "ћирилица",
+                "code": "Cyrl"
             }
         },
         "direction": "ltr"
@@ -725,6 +840,19 @@
         "direction": "ltr"
     },
     {
+        "display": "Cherokee",
+        "native": "ᏣᎳᎩ",
+        "code": "chr",
+        "details": {
+            "language": {
+                "display": "Cherokee",
+                "native": "ᏣᎳᎩ",
+                "code": "chr"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
         "display": "Czech",
         "native": "čeština",
         "code": "cs",
@@ -733,6 +861,19 @@
                 "display": "Czech",
                 "native": "čeština",
                 "code": "cs"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "Chuvash",
+        "native": "чӑваш чӗлхи",
+        "code": "cv",
+        "details": {
+            "language": {
+                "display": "Chuvash",
+                "native": "чӑваш чӗлхи",
+                "code": "cv"
             }
         },
         "direction": "ltr"
@@ -755,7 +896,11 @@
         "native": "dansk",
         "code": "da",
         "details": {
-            "language": { "display": "Danish", "native": "dansk", "code": "da" }
+            "language": {
+                "display": "Danish",
+                "native": "dansk",
+                "code": "da"
+            }
         },
         "direction": "ltr"
     },
@@ -894,6 +1039,19 @@
                 "display": "Luxembourg",
                 "native": "Luxemburg",
                 "code": "LU"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "Lower Sorbian",
+        "native": "dolnoserbšćina",
+        "code": "dsb",
+        "details": {
+            "language": {
+                "display": "Lower Sorbian",
+                "native": "dolnoserbšćina",
+                "code": "dsb"
             }
         },
         "direction": "ltr"
@@ -1352,6 +1510,24 @@
         "direction": "ltr"
     },
     {
+        "display": "English (Czechia)",
+        "native": "English (Czechia)",
+        "code": "en-CZ",
+        "details": {
+            "language": {
+                "display": "English",
+                "native": "English",
+                "code": "en"
+            },
+            "territory": {
+                "display": "Czechia",
+                "native": "Czechia",
+                "code": "CZ"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
         "display": "English (Germany)",
         "native": "English (Germany)",
         "code": "en-DE",
@@ -1424,6 +1600,24 @@
         "direction": "ltr"
     },
     {
+        "display": "English (Estonia)",
+        "native": "English (Estonia)",
+        "code": "en-EE",
+        "details": {
+            "language": {
+                "display": "English",
+                "native": "English",
+                "code": "en"
+            },
+            "territory": {
+                "display": "Estonia",
+                "native": "Estonia",
+                "code": "EE"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
         "display": "English (Eritrea)",
         "native": "English (Eritrea)",
         "code": "en-ER",
@@ -1437,6 +1631,24 @@
                 "display": "Eritrea",
                 "native": "Eritrea",
                 "code": "ER"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "English (Spain)",
+        "native": "English (Spain)",
+        "code": "en-ES",
+        "details": {
+            "language": {
+                "display": "English",
+                "native": "English",
+                "code": "en"
+            },
+            "territory": {
+                "display": "Spain",
+                "native": "Spain",
+                "code": "ES"
             }
         },
         "direction": "ltr"
@@ -1469,7 +1681,11 @@
                 "native": "English",
                 "code": "en"
             },
-            "territory": { "display": "Fiji", "native": "Fiji", "code": "FJ" }
+            "territory": {
+                "display": "Fiji",
+                "native": "Fiji",
+                "code": "FJ"
+            }
         },
         "direction": "ltr"
     },
@@ -1505,6 +1721,24 @@
                 "display": "Micronesia",
                 "native": "Micronesia",
                 "code": "FM"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "English (France)",
+        "native": "English (France)",
+        "code": "en-FR",
+        "details": {
+            "language": {
+                "display": "English",
+                "native": "English",
+                "code": "en"
+            },
+            "territory": {
+                "display": "France",
+                "native": "France",
+                "code": "FR"
             }
         },
         "direction": "ltr"
@@ -1546,6 +1780,24 @@
         "direction": "ltr"
     },
     {
+        "display": "English (Georgia)",
+        "native": "English (Georgia)",
+        "code": "en-GE",
+        "details": {
+            "language": {
+                "display": "English",
+                "native": "English",
+                "code": "en"
+            },
+            "territory": {
+                "display": "Georgia",
+                "native": "Georgia",
+                "code": "GE"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
         "display": "English (Guernsey)",
         "native": "English (Guernsey)",
         "code": "en-GG",
@@ -1573,7 +1825,11 @@
                 "native": "English",
                 "code": "en"
             },
-            "territory": { "display": "Ghana", "native": "Ghana", "code": "GH" }
+            "territory": {
+                "display": "Ghana",
+                "native": "Ghana",
+                "code": "GH"
+            }
         },
         "direction": "ltr"
     },
@@ -1614,6 +1870,24 @@
         "direction": "ltr"
     },
     {
+        "display": "English (South Georgia & South Sandwich Islands)",
+        "native": "English (South Georgia & South Sandwich Islands)",
+        "code": "en-GS",
+        "details": {
+            "language": {
+                "display": "English",
+                "native": "English",
+                "code": "en"
+            },
+            "territory": {
+                "display": "South Georgia & South Sandwich Islands",
+                "native": "South Georgia & South Sandwich Islands",
+                "code": "GS"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
         "display": "English (Guam)",
         "native": "English (Guam)",
         "code": "en-GU",
@@ -1623,7 +1897,11 @@
                 "native": "English",
                 "code": "en"
             },
-            "territory": { "display": "Guam", "native": "Guam", "code": "GU" }
+            "territory": {
+                "display": "Guam",
+                "native": "Guam",
+                "code": "GU"
+            }
         },
         "direction": "ltr"
     },
@@ -1659,6 +1937,42 @@
                 "display": "Hong Kong SAR China",
                 "native": "Hong Kong SAR China",
                 "code": "HK"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "English (Hungary)",
+        "native": "English (Hungary)",
+        "code": "en-HU",
+        "details": {
+            "language": {
+                "display": "English",
+                "native": "English",
+                "code": "en"
+            },
+            "territory": {
+                "display": "Hungary",
+                "native": "Hungary",
+                "code": "HU"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "English (Indonesia)",
+        "native": "English (Indonesia)",
+        "code": "en-ID",
+        "details": {
+            "language": {
+                "display": "English",
+                "native": "English",
+                "code": "en"
+            },
+            "territory": {
+                "display": "Indonesia",
+                "native": "Indonesia",
+                "code": "ID"
             }
         },
         "direction": "ltr"
@@ -1727,7 +2041,11 @@
                 "native": "English",
                 "code": "en"
             },
-            "territory": { "display": "India", "native": "India", "code": "IN" }
+            "territory": {
+                "display": "India",
+                "native": "India",
+                "code": "IN"
+            }
         },
         "direction": "ltr"
     },
@@ -1745,6 +2063,24 @@
                 "display": "British Indian Ocean Territory",
                 "native": "British Indian Ocean Territory",
                 "code": "IO"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "English (Italy)",
+        "native": "English (Italy)",
+        "code": "en-IT",
+        "details": {
+            "language": {
+                "display": "English",
+                "native": "English",
+                "code": "en"
+            },
+            "territory": {
+                "display": "Italy",
+                "native": "Italy",
+                "code": "IT"
             }
         },
         "direction": "ltr"
@@ -1786,6 +2122,24 @@
         "direction": "ltr"
     },
     {
+        "display": "English (Japan)",
+        "native": "English (Japan)",
+        "code": "en-JP",
+        "details": {
+            "language": {
+                "display": "English",
+                "native": "English",
+                "code": "en"
+            },
+            "territory": {
+                "display": "Japan",
+                "native": "Japan",
+                "code": "JP"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
         "display": "English (Kenya)",
         "native": "English (Kenya)",
         "code": "en-KE",
@@ -1795,7 +2149,11 @@
                 "native": "English",
                 "code": "en"
             },
-            "territory": { "display": "Kenya", "native": "Kenya", "code": "KE" }
+            "territory": {
+                "display": "Kenya",
+                "native": "Kenya",
+                "code": "KE"
+            }
         },
         "direction": "ltr"
     },
@@ -1908,6 +2266,42 @@
         "direction": "ltr"
     },
     {
+        "display": "English (Lithuania)",
+        "native": "English (Lithuania)",
+        "code": "en-LT",
+        "details": {
+            "language": {
+                "display": "English",
+                "native": "English",
+                "code": "en"
+            },
+            "territory": {
+                "display": "Lithuania",
+                "native": "Lithuania",
+                "code": "LT"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "English (Latvia)",
+        "native": "English (Latvia)",
+        "code": "en-LV",
+        "details": {
+            "language": {
+                "display": "English",
+                "native": "English",
+                "code": "en"
+            },
+            "territory": {
+                "display": "Latvia",
+                "native": "Latvia",
+                "code": "LV"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
         "display": "English (Madagascar)",
         "native": "English (Madagascar)",
         "code": "en-MG",
@@ -2007,7 +2401,11 @@
                 "native": "English",
                 "code": "en"
             },
-            "territory": { "display": "Malta", "native": "Malta", "code": "MT" }
+            "territory": {
+                "display": "Malta",
+                "native": "Malta",
+                "code": "MT"
+            }
         },
         "direction": "ltr"
     },
@@ -2156,6 +2554,24 @@
         "direction": "ltr"
     },
     {
+        "display": "English (Norway)",
+        "native": "English (Norway)",
+        "code": "en-NO",
+        "details": {
+            "language": {
+                "display": "English",
+                "native": "English",
+                "code": "en"
+            },
+            "territory": {
+                "display": "Norway",
+                "native": "Norway",
+                "code": "NO"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
         "display": "English (Nauru)",
         "native": "English (Nauru)",
         "code": "en-NR",
@@ -2165,7 +2581,11 @@
                 "native": "English",
                 "code": "en"
             },
-            "territory": { "display": "Nauru", "native": "Nauru", "code": "NR" }
+            "territory": {
+                "display": "Nauru",
+                "native": "Nauru",
+                "code": "NR"
+            }
         },
         "direction": "ltr"
     },
@@ -2179,7 +2599,11 @@
                 "native": "English",
                 "code": "en"
             },
-            "territory": { "display": "Niue", "native": "Niue", "code": "NU" }
+            "territory": {
+                "display": "Niue",
+                "native": "Niue",
+                "code": "NU"
+            }
         },
         "direction": "ltr"
     },
@@ -2256,6 +2680,24 @@
         "direction": "ltr"
     },
     {
+        "display": "English (Poland)",
+        "native": "English (Poland)",
+        "code": "en-PL",
+        "details": {
+            "language": {
+                "display": "English",
+                "native": "English",
+                "code": "en"
+            },
+            "territory": {
+                "display": "Poland",
+                "native": "Poland",
+                "code": "PL"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
         "display": "English (Pitcairn Islands)",
         "native": "English (Pitcairn Islands)",
         "code": "en-PN",
@@ -2292,6 +2734,24 @@
         "direction": "ltr"
     },
     {
+        "display": "English (Portugal)",
+        "native": "English (Portugal)",
+        "code": "en-PT",
+        "details": {
+            "language": {
+                "display": "English",
+                "native": "English",
+                "code": "en"
+            },
+            "territory": {
+                "display": "Portugal",
+                "native": "Portugal",
+                "code": "PT"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
         "display": "English (Palau)",
         "native": "English (Palau)",
         "code": "en-PW",
@@ -2301,7 +2761,29 @@
                 "native": "English",
                 "code": "en"
             },
-            "territory": { "display": "Palau", "native": "Palau", "code": "PW" }
+            "territory": {
+                "display": "Palau",
+                "native": "Palau",
+                "code": "PW"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "English (Romania)",
+        "native": "English (Romania)",
+        "code": "en-RO",
+        "details": {
+            "language": {
+                "display": "English",
+                "native": "English",
+                "code": "en"
+            },
+            "territory": {
+                "display": "Romania",
+                "native": "Romania",
+                "code": "RO"
+            }
         },
         "direction": "ltr"
     },
@@ -2369,7 +2851,11 @@
                 "native": "English",
                 "code": "en"
             },
-            "territory": { "display": "Sudan", "native": "Sudan", "code": "SD" }
+            "territory": {
+                "display": "Sudan",
+                "native": "Sudan",
+                "code": "SD"
+            }
         },
         "direction": "ltr"
     },
@@ -2410,8 +2896,8 @@
         "direction": "ltr"
     },
     {
-        "display": "English (St. Helena)",
-        "native": "English (St Helena)",
+        "display": "English (St. Helena, Ascension & Tristan da Cunha)",
+        "native": "English (St Helena, Ascension & Tristan da Cunha)",
         "code": "en-SH",
         "details": {
             "language": {
@@ -2420,8 +2906,8 @@
                 "code": "en"
             },
             "territory": {
-                "display": "St. Helena",
-                "native": "St Helena",
+                "display": "St. Helena, Ascension & Tristan da Cunha",
+                "native": "St Helena, Ascension & Tristan da Cunha",
                 "code": "SH"
             }
         },
@@ -2441,6 +2927,24 @@
                 "display": "Slovenia",
                 "native": "Slovenia",
                 "code": "SI"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "English (Slovakia)",
+        "native": "English (Slovakia)",
+        "code": "en-SK",
+        "details": {
+            "language": {
+                "display": "English",
+                "native": "English",
+                "code": "en"
+            },
+            "territory": {
+                "display": "Slovakia",
+                "native": "Slovakia",
+                "code": "SK"
             }
         },
         "direction": "ltr"
@@ -2563,7 +3067,11 @@
                 "native": "English",
                 "code": "en"
             },
-            "territory": { "display": "Tonga", "native": "Tonga", "code": "TO" }
+            "territory": {
+                "display": "Tonga",
+                "native": "Tonga",
+                "code": "TO"
+            }
         },
         "direction": "ltr"
     },
@@ -2617,6 +3125,24 @@
                 "display": "Tanzania",
                 "native": "Tanzania",
                 "code": "TZ"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "English (Ukraine)",
+        "native": "English (Ukraine)",
+        "code": "en-UA",
+        "details": {
+            "language": {
+                "display": "English",
+                "native": "English",
+                "code": "en"
+            },
+            "territory": {
+                "display": "Ukraine",
+                "native": "Ukraine",
+                "code": "UA"
             }
         },
         "direction": "ltr"
@@ -2739,7 +3265,11 @@
                 "native": "English",
                 "code": "en"
             },
-            "territory": { "display": "Samoa", "native": "Samoa", "code": "WS" }
+            "territory": {
+                "display": "Samoa",
+                "native": "Samoa",
+                "code": "WS"
+            }
         },
         "direction": "ltr"
     },
@@ -2910,7 +3440,11 @@
                 "native": "español",
                 "code": "es"
             },
-            "territory": { "display": "Chile", "native": "Chile", "code": "CL" }
+            "territory": {
+                "display": "Chile",
+                "native": "Chile",
+                "code": "CL"
+            }
         },
         "direction": "ltr"
     },
@@ -2960,7 +3494,11 @@
                 "native": "español",
                 "code": "es"
             },
-            "territory": { "display": "Cuba", "native": "Cuba", "code": "CU" }
+            "territory": {
+                "display": "Cuba",
+                "native": "Cuba",
+                "code": "CU"
+            }
         },
         "direction": "ltr"
     },
@@ -3154,7 +3692,11 @@
                 "native": "español",
                 "code": "es"
             },
-            "territory": { "display": "Peru", "native": "Perú", "code": "PE" }
+            "territory": {
+                "display": "Peru",
+                "native": "Perú",
+                "code": "PE"
+            }
         },
         "direction": "ltr"
     },
@@ -3342,6 +3884,277 @@
         "direction": "rtl"
     },
     {
+        "display": "Fula (Adlam)",
+        "native": "𞤆𞤵𞤤𞤢𞤪 (𞤀𞤁𞤂𞤢𞤃)",
+        "code": "ff-Adlm",
+        "details": {
+            "language": {
+                "display": "Fula",
+                "native": "𞤆𞤵𞤤𞤢𞤪",
+                "code": "ff"
+            },
+            "script": {
+                "display": "Adlam",
+                "native": "𞤀𞤁𞤂𞤢𞤃",
+                "code": "Adlm"
+            }
+        },
+        "direction": "rtl"
+    },
+    {
+        "display": "Fula (Burkina Faso) (Adlam)",
+        "native": "𞤆𞤵𞤤𞤢𞤪 (𞤄𞤵𞤪𞤳𞤭𞤲𞤢 𞤊𞤢𞤧𞤮𞥅) (𞤀𞤁𞤂𞤢𞤃)",
+        "code": "ff-Adlm-BF",
+        "details": {
+            "language": {
+                "display": "Fula",
+                "native": "𞤆𞤵𞤤𞤢𞤪",
+                "code": "ff"
+            },
+            "territory": {
+                "display": "Burkina Faso",
+                "native": "𞤄𞤵𞤪𞤳𞤭𞤲𞤢 𞤊𞤢𞤧𞤮𞥅",
+                "code": "BF"
+            },
+            "script": {
+                "display": "Adlam",
+                "native": "𞤀𞤁𞤂𞤢𞤃",
+                "code": "Adlm"
+            }
+        },
+        "direction": "rtl"
+    },
+    {
+        "display": "Fula (Cameroon) (Adlam)",
+        "native": "𞤆𞤵𞤤𞤢𞤪 (𞤑𞤢𞤥𞤢𞤪𞤵𞥅𞤲) (𞤀𞤁𞤂𞤢𞤃)",
+        "code": "ff-Adlm-CM",
+        "details": {
+            "language": {
+                "display": "Fula",
+                "native": "𞤆𞤵𞤤𞤢𞤪",
+                "code": "ff"
+            },
+            "territory": {
+                "display": "Cameroon",
+                "native": "𞤑𞤢𞤥𞤢𞤪𞤵𞥅𞤲",
+                "code": "CM"
+            },
+            "script": {
+                "display": "Adlam",
+                "native": "𞤀𞤁𞤂𞤢𞤃",
+                "code": "Adlm"
+            }
+        },
+        "direction": "rtl"
+    },
+    {
+        "display": "Fula (Ghana) (Adlam)",
+        "native": "𞤆𞤵𞤤𞤢𞤪 (𞤘𞤢𞤲𞤢) (𞤀𞤁𞤂𞤢𞤃)",
+        "code": "ff-Adlm-GH",
+        "details": {
+            "language": {
+                "display": "Fula",
+                "native": "𞤆𞤵𞤤𞤢𞤪",
+                "code": "ff"
+            },
+            "territory": {
+                "display": "Ghana",
+                "native": "𞤘𞤢𞤲𞤢",
+                "code": "GH"
+            },
+            "script": {
+                "display": "Adlam",
+                "native": "𞤀𞤁𞤂𞤢𞤃",
+                "code": "Adlm"
+            }
+        },
+        "direction": "rtl"
+    },
+    {
+        "display": "Fula (Gambia) (Adlam)",
+        "native": "𞤆𞤵𞤤𞤢𞤪 (𞤘𞤢𞤥𞤦𞤭𞤴𞤢) (𞤀𞤁𞤂𞤢𞤃)",
+        "code": "ff-Adlm-GM",
+        "details": {
+            "language": {
+                "display": "Fula",
+                "native": "𞤆𞤵𞤤𞤢𞤪",
+                "code": "ff"
+            },
+            "territory": {
+                "display": "Gambia",
+                "native": "𞤘𞤢𞤥𞤦𞤭𞤴𞤢",
+                "code": "GM"
+            },
+            "script": {
+                "display": "Adlam",
+                "native": "𞤀𞤁𞤂𞤢𞤃",
+                "code": "Adlm"
+            }
+        },
+        "direction": "rtl"
+    },
+    {
+        "display": "Fula (Guinea-Bissau) (Adlam)",
+        "native": "𞤆𞤵𞤤𞤢𞤪 (𞤘𞤭𞤲𞤫-𞤄𞤭𞤧𞤢𞤱𞤮𞥅) (𞤀𞤁𞤂𞤢𞤃)",
+        "code": "ff-Adlm-GW",
+        "details": {
+            "language": {
+                "display": "Fula",
+                "native": "𞤆𞤵𞤤𞤢𞤪",
+                "code": "ff"
+            },
+            "territory": {
+                "display": "Guinea-Bissau",
+                "native": "𞤘𞤭𞤲𞤫-𞤄𞤭𞤧𞤢𞤱𞤮𞥅",
+                "code": "GW"
+            },
+            "script": {
+                "display": "Adlam",
+                "native": "𞤀𞤁𞤂𞤢𞤃",
+                "code": "Adlm"
+            }
+        },
+        "direction": "rtl"
+    },
+    {
+        "display": "Fula (Liberia) (Adlam)",
+        "native": "𞤆𞤵𞤤𞤢𞤪 (𞤂𞤢𞤦𞤭𞤪𞤭𞤴𞤢𞥄) (𞤀𞤁𞤂𞤢𞤃)",
+        "code": "ff-Adlm-LR",
+        "details": {
+            "language": {
+                "display": "Fula",
+                "native": "𞤆𞤵𞤤𞤢𞤪",
+                "code": "ff"
+            },
+            "territory": {
+                "display": "Liberia",
+                "native": "𞤂𞤢𞤦𞤭𞤪𞤭𞤴𞤢𞥄",
+                "code": "LR"
+            },
+            "script": {
+                "display": "Adlam",
+                "native": "𞤀𞤁𞤂𞤢𞤃",
+                "code": "Adlm"
+            }
+        },
+        "direction": "rtl"
+    },
+    {
+        "display": "Fula (Mauritania) (Adlam)",
+        "native": "𞤆𞤵𞤤𞤢𞤪 (𞤃𞤮𞤪𞤼𞤢𞤲𞤭𞥅) (𞤀𞤁𞤂𞤢𞤃)",
+        "code": "ff-Adlm-MR",
+        "details": {
+            "language": {
+                "display": "Fula",
+                "native": "𞤆𞤵𞤤𞤢𞤪",
+                "code": "ff"
+            },
+            "territory": {
+                "display": "Mauritania",
+                "native": "𞤃𞤮𞤪𞤼𞤢𞤲𞤭𞥅",
+                "code": "MR"
+            },
+            "script": {
+                "display": "Adlam",
+                "native": "𞤀𞤁𞤂𞤢𞤃",
+                "code": "Adlm"
+            }
+        },
+        "direction": "rtl"
+    },
+    {
+        "display": "Fula (Niger) (Adlam)",
+        "native": "𞤆𞤵𞤤𞤢𞤪 (𞤐𞤭𞥅𞤶𞤫𞤪) (𞤀𞤁𞤂𞤢𞤃)",
+        "code": "ff-Adlm-NE",
+        "details": {
+            "language": {
+                "display": "Fula",
+                "native": "𞤆𞤵𞤤𞤢𞤪",
+                "code": "ff"
+            },
+            "territory": {
+                "display": "Niger",
+                "native": "𞤐𞤭𞥅𞤶𞤫𞤪",
+                "code": "NE"
+            },
+            "script": {
+                "display": "Adlam",
+                "native": "𞤀𞤁𞤂𞤢𞤃",
+                "code": "Adlm"
+            }
+        },
+        "direction": "rtl"
+    },
+    {
+        "display": "Fula (Nigeria) (Adlam)",
+        "native": "𞤆𞤵𞤤𞤢𞤪 (𞤐𞤢𞤶𞤫𞤪𞤭𞤴𞤢𞥄) (𞤀𞤁𞤂𞤢𞤃)",
+        "code": "ff-Adlm-NG",
+        "details": {
+            "language": {
+                "display": "Fula",
+                "native": "𞤆𞤵𞤤𞤢𞤪",
+                "code": "ff"
+            },
+            "territory": {
+                "display": "Nigeria",
+                "native": "𞤐𞤢𞤶𞤫𞤪𞤭𞤴𞤢𞥄",
+                "code": "NG"
+            },
+            "script": {
+                "display": "Adlam",
+                "native": "𞤀𞤁𞤂𞤢𞤃",
+                "code": "Adlm"
+            }
+        },
+        "direction": "rtl"
+    },
+    {
+        "display": "Fula (Sierra Leone) (Adlam)",
+        "native": "𞤆𞤵𞤤𞤢𞤪 (𞤅𞤢𞤪𞤢𞤤𞤮𞤲) (𞤀𞤁𞤂𞤢𞤃)",
+        "code": "ff-Adlm-SL",
+        "details": {
+            "language": {
+                "display": "Fula",
+                "native": "𞤆𞤵𞤤𞤢𞤪",
+                "code": "ff"
+            },
+            "territory": {
+                "display": "Sierra Leone",
+                "native": "𞤅𞤢𞤪𞤢𞤤𞤮𞤲",
+                "code": "SL"
+            },
+            "script": {
+                "display": "Adlam",
+                "native": "𞤀𞤁𞤂𞤢𞤃",
+                "code": "Adlm"
+            }
+        },
+        "direction": "rtl"
+    },
+    {
+        "display": "Fula (Senegal) (Adlam)",
+        "native": "𞤆𞤵𞤤𞤢𞤪 (𞤅𞤫𞤲𞤫𞤺𞤢𞥄𞤤) (𞤀𞤁𞤂𞤢𞤃)",
+        "code": "ff-Adlm-SN",
+        "details": {
+            "language": {
+                "display": "Fula",
+                "native": "𞤆𞤵𞤤𞤢𞤪",
+                "code": "ff"
+            },
+            "territory": {
+                "display": "Senegal",
+                "native": "𞤅𞤫𞤲𞤫𞤺𞤢𞥄𞤤",
+                "code": "SN"
+            },
+            "script": {
+                "display": "Adlam",
+                "native": "𞤀𞤁𞤂𞤢𞤃",
+                "code": "Adlm"
+            }
+        },
+        "direction": "rtl"
+    },
+    {
         "display": "Finnish",
         "native": "suomi",
         "code": "fi",
@@ -3444,7 +4257,11 @@
                 "native": "français",
                 "code": "fr"
             },
-            "territory": { "display": "Benin", "native": "Bénin", "code": "BJ" }
+            "territory": {
+                "display": "Benin",
+                "native": "Bénin",
+                "code": "BJ"
+            }
         },
         "direction": "ltr"
     },
@@ -3638,7 +4455,11 @@
                 "native": "français",
                 "code": "fr"
             },
-            "territory": { "display": "Gabon", "native": "Gabon", "code": "GA" }
+            "territory": {
+                "display": "Gabon",
+                "native": "Gabon",
+                "code": "GA"
+            }
         },
         "direction": "ltr"
     },
@@ -3724,7 +4545,11 @@
                 "native": "français",
                 "code": "fr"
             },
-            "territory": { "display": "Haiti", "native": "Haïti", "code": "HT" }
+            "territory": {
+                "display": "Haiti",
+                "native": "Haïti",
+                "code": "HT"
+            }
         },
         "direction": "ltr"
     },
@@ -3846,7 +4671,11 @@
                 "native": "français",
                 "code": "fr"
             },
-            "territory": { "display": "Mali", "native": "Mali", "code": "ML" }
+            "territory": {
+                "display": "Mali",
+                "native": "Mali",
+                "code": "ML"
+            }
         },
         "direction": "ltr"
     },
@@ -3932,7 +4761,11 @@
                 "native": "français",
                 "code": "fr"
             },
-            "territory": { "display": "Niger", "native": "Niger", "code": "NE" }
+            "territory": {
+                "display": "Niger",
+                "native": "Niger",
+                "code": "NE"
+            }
         },
         "direction": "ltr"
     },
@@ -4054,7 +4887,11 @@
                 "native": "français",
                 "code": "fr"
             },
-            "territory": { "display": "Syria", "native": "Syrie", "code": "SY" }
+            "territory": {
+                "display": "Syria",
+                "native": "Syrie",
+                "code": "SY"
+            }
         },
         "direction": "ltr"
     },
@@ -4068,7 +4905,11 @@
                 "native": "français",
                 "code": "fr"
             },
-            "territory": { "display": "Chad", "native": "Tchad", "code": "TD" }
+            "territory": {
+                "display": "Chad",
+                "native": "Tchad",
+                "code": "TD"
+            }
         },
         "direction": "ltr"
     },
@@ -4082,7 +4923,11 @@
                 "native": "français",
                 "code": "fr"
             },
-            "territory": { "display": "Togo", "native": "Togo", "code": "TG" }
+            "territory": {
+                "display": "Togo",
+                "native": "Togo",
+                "code": "TG"
+            }
         },
         "direction": "ltr"
     },
@@ -4233,7 +5078,11 @@
         "native": "Hausa",
         "code": "ha",
         "details": {
-            "language": { "display": "Hausa", "native": "Hausa", "code": "ha" }
+            "language": {
+                "display": "Hausa",
+                "native": "Hausa",
+                "code": "ha"
+            }
         },
         "direction": "ltr"
     },
@@ -4242,8 +5091,16 @@
         "native": "Hausa (Gana)",
         "code": "ha-GH",
         "details": {
-            "language": { "display": "Hausa", "native": "Hausa", "code": "ha" },
-            "territory": { "display": "Ghana", "native": "Gana", "code": "GH" }
+            "language": {
+                "display": "Hausa",
+                "native": "Hausa",
+                "code": "ha"
+            },
+            "territory": {
+                "display": "Ghana",
+                "native": "Gana",
+                "code": "GH"
+            }
         },
         "direction": "ltr"
     },
@@ -4252,8 +5109,16 @@
         "native": "Hausa (Nijar)",
         "code": "ha-NE",
         "details": {
-            "language": { "display": "Hausa", "native": "Hausa", "code": "ha" },
-            "territory": { "display": "Niger", "native": "Nijar", "code": "NE" }
+            "language": {
+                "display": "Hausa",
+                "native": "Hausa",
+                "code": "ha"
+            },
+            "territory": {
+                "display": "Niger",
+                "native": "Nijar",
+                "code": "NE"
+            }
         },
         "direction": "ltr"
     },
@@ -4262,7 +5127,11 @@
         "native": "עברית",
         "code": "he",
         "details": {
-            "language": { "display": "Hebrew", "native": "עברית", "code": "he" }
+            "language": {
+                "display": "Hebrew",
+                "native": "עברית",
+                "code": "he"
+            }
         },
         "direction": "rtl"
     },
@@ -4271,21 +5140,29 @@
         "native": "हिन्दी",
         "code": "hi",
         "details": {
-            "language": { "display": "Hindi", "native": "हिन्दी", "code": "hi" }
+            "language": {
+                "display": "Hindi",
+                "native": "हिन्दी",
+                "code": "hi"
+            }
         },
         "direction": "ltr"
     },
     {
-        "display": "English (Latin)",
-        "native": "English (Latin)",
+        "display": "Hindi (Latin)",
+        "native": "Hindi (Latin)",
         "code": "hi-Latn",
         "details": {
             "language": {
-                "display": "English",
-                "native": "English",
-                "code": "en"
+                "display": "Hindi",
+                "native": "Hindi",
+                "code": "hi"
             },
-            "script": { "display": "Latin", "native": "Latin", "code": "Latn" }
+            "script": {
+                "display": "Latin",
+                "native": "Latin",
+                "code": "Latn"
+            }
         },
         "direction": "ltr"
     },
@@ -4316,6 +5193,19 @@
                 "display": "Bosnia & Herzegovina",
                 "native": "Bosna i Hercegovina",
                 "code": "BA"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "Upper Sorbian",
+        "native": "hornjoserbšćina",
+        "code": "hsb",
+        "details": {
+            "language": {
+                "display": "Upper Sorbian",
+                "native": "hornjoserbšćina",
+                "code": "hsb"
             }
         },
         "direction": "ltr"
@@ -4361,10 +5251,14 @@
     },
     {
         "display": "Igbo",
-        "native": "Igbo",
+        "native": "Asụsụ Igbo",
         "code": "ig",
         "details": {
-            "language": { "display": "Igbo", "native": "Igbo", "code": "ig" }
+            "language": {
+                "display": "Igbo",
+                "native": "Asụsụ Igbo",
+                "code": "ig"
+            }
         },
         "direction": "ltr"
     },
@@ -4501,11 +5395,69 @@
         "direction": "ltr"
     },
     {
+        "display": "Kazakh (Arabic)",
+        "native": "قازاق ءتىلى (اراب جازۋى)",
+        "code": "kk-Arab",
+        "details": {
+            "language": {
+                "display": "Kazakh",
+                "native": "قازاق ءتىلى",
+                "code": "kk"
+            },
+            "script": {
+                "display": "Arabic",
+                "native": "اراب جازۋى",
+                "code": "Arab"
+            }
+        },
+        "direction": "rtl"
+    },
+    {
+        "display": "Kazakh (Cyrillic)",
+        "native": "қазақ тілі (кирилл жазуы)",
+        "code": "kk-Cyrl",
+        "details": {
+            "language": {
+                "display": "Kazakh",
+                "native": "қазақ тілі",
+                "code": "kk"
+            },
+            "script": {
+                "display": "Cyrillic",
+                "native": "кирилл жазуы",
+                "code": "Cyrl"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "Kazakh (Kazakhstan)",
+        "native": "қазақ тілі (Қазақстан)",
+        "code": "kk-KZ",
+        "details": {
+            "language": {
+                "display": "Kazakh",
+                "native": "қазақ тілі",
+                "code": "kk"
+            },
+            "territory": {
+                "display": "Kazakhstan",
+                "native": "Қазақстан",
+                "code": "KZ"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
         "display": "Khmer",
         "native": "ខ្មែរ",
         "code": "km",
         "details": {
-            "language": { "display": "Khmer", "native": "ខ្មែរ", "code": "km" }
+            "language": {
+                "display": "Khmer",
+                "native": "ខ្មែរ",
+                "code": "km"
+            }
         },
         "direction": "ltr"
     },
@@ -4531,6 +5483,24 @@
                 "display": "Korean",
                 "native": "한국어",
                 "code": "ko"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "Korean (China)",
+        "native": "한국어 (중국)",
+        "code": "ko-CN",
+        "details": {
+            "language": {
+                "display": "Korean",
+                "native": "한국어",
+                "code": "ko"
+            },
+            "territory": {
+                "display": "China",
+                "native": "중국",
+                "code": "CN"
             }
         },
         "direction": "ltr"
@@ -4567,6 +5537,114 @@
         "direction": "ltr"
     },
     {
+        "display": "Konkani (Devanagari)",
+        "native": "कोंकणी (देवनागरी)",
+        "code": "kok-Deva",
+        "details": {
+            "language": {
+                "display": "Konkani",
+                "native": "कोंकणी",
+                "code": "kok"
+            },
+            "script": {
+                "display": "Devanagari",
+                "native": "देवनागरी",
+                "code": "Deva"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "Konkani (Latin)",
+        "native": "Konknni (Romi)",
+        "code": "kok-Latn",
+        "details": {
+            "language": {
+                "display": "Konkani",
+                "native": "Konknni",
+                "code": "kok"
+            },
+            "script": {
+                "display": "Latin",
+                "native": "Romi",
+                "code": "Latn"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "Kashmiri (Devanagari)",
+        "native": "कॉशुर (देवनागरी)",
+        "code": "ks-Deva",
+        "details": {
+            "language": {
+                "display": "Kashmiri",
+                "native": "कॉशुर",
+                "code": "ks"
+            },
+            "script": {
+                "display": "Devanagari",
+                "native": "देवनागरी",
+                "code": "Deva"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "Kuvi (Devanagari)",
+        "native": "कुवि (देवनागरी)",
+        "code": "kxv-Deva",
+        "details": {
+            "language": {
+                "display": "Kuvi",
+                "native": "कुवि",
+                "code": "kxv"
+            },
+            "script": {
+                "display": "Devanagari",
+                "native": "देवनागरी",
+                "code": "Deva"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "Kuvi (Odia)",
+        "native": "କୁୱି (ଅଡ଼ିଆ)",
+        "code": "kxv-Orya",
+        "details": {
+            "language": {
+                "display": "Kuvi",
+                "native": "କୁୱି",
+                "code": "kxv"
+            },
+            "script": {
+                "display": "Odia",
+                "native": "ଅଡ଼ିଆ",
+                "code": "Orya"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "Kuvi (Telugu)",
+        "native": "కువి (తెలుగు)",
+        "code": "kxv-Telu",
+        "details": {
+            "language": {
+                "display": "Kuvi",
+                "native": "కువి",
+                "code": "kxv"
+            },
+            "script": {
+                "display": "Telugu",
+                "native": "తెలుగు",
+                "code": "Telu"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
         "display": "Kyrgyz",
         "native": "кыргызча",
         "code": "ky",
@@ -4584,7 +5662,11 @@
         "native": "ລາວ",
         "code": "lo",
         "details": {
-            "language": { "display": "Lao", "native": "ລາວ", "code": "lo" }
+            "language": {
+                "display": "Lao",
+                "native": "ລາວ",
+                "code": "lo"
+            }
         },
         "direction": "ltr"
     },
@@ -4671,7 +5753,11 @@
         "native": "Melayu",
         "code": "ms",
         "details": {
-            "language": { "display": "Malay", "native": "Melayu", "code": "ms" }
+            "language": {
+                "display": "Malay",
+                "native": "Melayu",
+                "code": "ms"
+            }
         },
         "direction": "ltr"
     },
@@ -4796,7 +5882,11 @@
                 "native": "नेपाली",
                 "code": "ne"
             },
-            "territory": { "display": "India", "native": "भारत", "code": "IN" }
+            "territory": {
+                "display": "India",
+                "native": "भारत",
+                "code": "IN"
+            }
         },
         "direction": "ltr"
     },
@@ -4823,7 +5913,11 @@
                 "native": "Nederlands",
                 "code": "nl"
             },
-            "territory": { "display": "Aruba", "native": "Aruba", "code": "AW" }
+            "territory": {
+                "display": "Aruba",
+                "native": "Aruba",
+                "code": "AW"
+            }
         },
         "direction": "ltr"
     },
@@ -4948,7 +6042,11 @@
         "native": "ଓଡ଼ିଆ",
         "code": "or",
         "details": {
-            "language": { "display": "Odia", "native": "ଓଡ଼ିଆ", "code": "or" }
+            "language": {
+                "display": "Odia",
+                "native": "ଓଡ଼ିଆ",
+                "code": "or"
+            }
         },
         "direction": "ltr"
     },
@@ -4964,6 +6062,24 @@
             }
         },
         "direction": "ltr"
+    },
+    {
+        "display": "Punjabi (Arabic)",
+        "native": "پنجابی (عربی)",
+        "code": "pa-Arab",
+        "details": {
+            "language": {
+                "display": "Punjabi",
+                "native": "پنجابی",
+                "code": "pa"
+            },
+            "script": {
+                "display": "Arabic",
+                "native": "عربی",
+                "code": "Arab"
+            }
+        },
+        "direction": "rtl"
     },
     {
         "display": "Punjabi (Gurmukhi)",
@@ -5014,7 +6130,11 @@
         "native": "پښتو",
         "code": "ps",
         "details": {
-            "language": { "display": "Pashto", "native": "پښتو", "code": "ps" }
+            "language": {
+                "display": "Pashto",
+                "native": "پښتو",
+                "code": "ps"
+            }
         },
         "direction": "rtl"
     },
@@ -5023,7 +6143,11 @@
         "native": "پښتو (پاکستان)",
         "code": "ps-PK",
         "details": {
-            "language": { "display": "Pashto", "native": "پښتو", "code": "ps" },
+            "language": {
+                "display": "Pashto",
+                "native": "پښتو",
+                "code": "ps"
+            },
             "territory": {
                 "display": "Pakistan",
                 "native": "پاکستان",
@@ -5244,6 +6368,55 @@
         "direction": "ltr"
     },
     {
+        "display": "Quechua",
+        "native": "Runasimi",
+        "code": "qu",
+        "details": {
+            "language": {
+                "display": "Quechua",
+                "native": "Runasimi",
+                "code": "qu"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "Quechua (Bolivia)",
+        "native": "Runasimi (Bolivia)",
+        "code": "qu-BO",
+        "details": {
+            "language": {
+                "display": "Quechua",
+                "native": "Runasimi",
+                "code": "qu"
+            },
+            "territory": {
+                "display": "Bolivia",
+                "native": "Bolivia",
+                "code": "BO"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "Quechua (Ecuador)",
+        "native": "Runasimi (Ecuador)",
+        "code": "qu-EC",
+        "details": {
+            "language": {
+                "display": "Quechua",
+                "native": "Runasimi",
+                "code": "qu"
+            },
+            "territory": {
+                "display": "Ecuador",
+                "native": "Ecuador",
+                "code": "EC"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
         "display": "Romanian",
         "native": "română",
         "code": "ro",
@@ -5382,7 +6555,11 @@
         "native": "سنڌي",
         "code": "sd",
         "details": {
-            "language": { "display": "Sindhi", "native": "سنڌي", "code": "sd" }
+            "language": {
+                "display": "Sindhi",
+                "native": "سنڌي",
+                "code": "sd"
+            }
         },
         "direction": "rtl"
     },
@@ -5391,10 +6568,54 @@
         "native": "سنڌي (عربي)",
         "code": "sd-Arab",
         "details": {
-            "language": { "display": "Sindhi", "native": "سنڌي", "code": "sd" },
-            "script": { "display": "Arabic", "native": "عربي", "code": "Arab" }
+            "language": {
+                "display": "Sindhi",
+                "native": "سنڌي",
+                "code": "sd"
+            },
+            "script": {
+                "display": "Arabic",
+                "native": "عربي",
+                "code": "Arab"
+            }
         },
         "direction": "rtl"
+    },
+    {
+        "display": "Sindhi (Devanagari)",
+        "native": "सिन्धी (देवनागिरी)",
+        "code": "sd-Deva",
+        "details": {
+            "language": {
+                "display": "Sindhi",
+                "native": "सिन्धी",
+                "code": "sd"
+            },
+            "script": {
+                "display": "Devanagari",
+                "native": "देवनागिरी",
+                "code": "Deva"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "Tachelhit (Latin)",
+        "native": "Tashelḥiyt (Latn)",
+        "code": "shi-Latn",
+        "details": {
+            "language": {
+                "display": "Tachelhit",
+                "native": "Tashelḥiyt",
+                "code": "shi"
+            },
+            "script": {
+                "display": "Latin",
+                "native": "Latn",
+                "code": "Latn"
+            }
+        },
+        "direction": "ltr"
     },
     {
         "display": "Sinhala",
@@ -5494,7 +6715,11 @@
                 "native": "Soomaali",
                 "code": "so"
             },
-            "territory": { "display": "Kenya", "native": "Kenya", "code": "KE" }
+            "territory": {
+                "display": "Kenya",
+                "native": "Kenya",
+                "code": "KE"
+            }
         },
         "direction": "ltr"
     },
@@ -5735,6 +6960,24 @@
         "direction": "ltr"
     },
     {
+        "display": "suz (Sunuwar)",
+        "native": "𑯒𑯅𑯍𑯅𑯓𑯖𑯄 (𑯒𑯅𑯍𑯅𑯓𑯖𑯄)",
+        "code": "suz-Sunu",
+        "details": {
+            "language": {
+                "display": "suz",
+                "native": "𑯒𑯅𑯍𑯅𑯓𑯖𑯄",
+                "code": "suz"
+            },
+            "script": {
+                "display": "Sunuwar",
+                "native": "𑯒𑯅𑯍𑯅𑯓𑯖𑯄",
+                "code": "Sunu"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
         "display": "Swedish",
         "native": "svenska",
         "code": "sv",
@@ -5798,7 +7041,7 @@
     },
     {
         "display": "Swahili (Congo - Kinshasa)",
-        "native": "Kiswahili (Jamhuri ya Kidemokrasia ya Kongo)",
+        "native": "Kiswahili (Kongo - Kinshasa)",
         "code": "sw-CD",
         "details": {
             "language": {
@@ -5808,7 +7051,7 @@
             },
             "territory": {
                 "display": "Congo - Kinshasa",
-                "native": "Jamhuri ya Kidemokrasia ya Kongo",
+                "native": "Kongo - Kinshasa",
                 "code": "CD"
             }
         },
@@ -5824,7 +7067,11 @@
                 "native": "Kiswahili",
                 "code": "sw"
             },
-            "territory": { "display": "Kenya", "native": "Kenya", "code": "KE" }
+            "territory": {
+                "display": "Kenya",
+                "native": "Kenya",
+                "code": "KE"
+            }
         },
         "direction": "ltr"
     },
@@ -5851,7 +7098,11 @@
         "native": "தமிழ்",
         "code": "ta",
         "details": {
-            "language": { "display": "Tamil", "native": "தமிழ்", "code": "ta" }
+            "language": {
+                "display": "Tamil",
+                "native": "தமிழ்",
+                "code": "ta"
+            }
         },
         "direction": "ltr"
     },
@@ -5860,7 +7111,11 @@
         "native": "தமிழ் (இலங்கை)",
         "code": "ta-LK",
         "details": {
-            "language": { "display": "Tamil", "native": "தமிழ்", "code": "ta" },
+            "language": {
+                "display": "Tamil",
+                "native": "தமிழ்",
+                "code": "ta"
+            },
             "territory": {
                 "display": "Sri Lanka",
                 "native": "இலங்கை",
@@ -5874,7 +7129,11 @@
         "native": "தமிழ் (மலேசியா)",
         "code": "ta-MY",
         "details": {
-            "language": { "display": "Tamil", "native": "தமிழ்", "code": "ta" },
+            "language": {
+                "display": "Tamil",
+                "native": "தமிழ்",
+                "code": "ta"
+            },
             "territory": {
                 "display": "Malaysia",
                 "native": "மலேசியா",
@@ -5888,7 +7147,11 @@
         "native": "தமிழ் (சிங்கப்பூர்)",
         "code": "ta-SG",
         "details": {
-            "language": { "display": "Tamil", "native": "தமிழ்", "code": "ta" },
+            "language": {
+                "display": "Tamil",
+                "native": "தமிழ்",
+                "code": "ta"
+            },
             "territory": {
                 "display": "Singapore",
                 "native": "சிங்கப்பூர்",
@@ -5915,7 +7178,11 @@
         "native": "ไทย",
         "code": "th",
         "details": {
-            "language": { "display": "Thai", "native": "ไทย", "code": "th" }
+            "language": {
+                "display": "Thai",
+                "native": "ไทย",
+                "code": "th"
+            }
         },
         "direction": "ltr"
     },
@@ -5981,7 +7248,11 @@
         "native": "اردو",
         "code": "ur",
         "details": {
-            "language": { "display": "Urdu", "native": "اردو", "code": "ur" }
+            "language": {
+                "display": "Urdu",
+                "native": "اردو",
+                "code": "ur"
+            }
         },
         "direction": "rtl"
     },
@@ -5990,8 +7261,16 @@
         "native": "اردو (بھارت)",
         "code": "ur-IN",
         "details": {
-            "language": { "display": "Urdu", "native": "اردو", "code": "ur" },
-            "territory": { "display": "India", "native": "بھارت", "code": "IN" }
+            "language": {
+                "display": "Urdu",
+                "native": "اردو",
+                "code": "ur"
+            },
+            "territory": {
+                "display": "India",
+                "native": "بھارت",
+                "code": "IN"
+            }
         },
         "direction": "rtl"
     },
@@ -6000,7 +7279,47 @@
         "native": "o‘zbek",
         "code": "uz",
         "details": {
-            "language": { "display": "Uzbek", "native": "o‘zbek", "code": "uz" }
+            "language": {
+                "display": "Uzbek",
+                "native": "o‘zbek",
+                "code": "uz"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "Uzbek (Arabic)",
+        "native": "اوزبیک (عربی)",
+        "code": "uz-Arab",
+        "details": {
+            "language": {
+                "display": "Uzbek",
+                "native": "اوزبیک",
+                "code": "uz"
+            },
+            "script": {
+                "display": "Arabic",
+                "native": "عربی",
+                "code": "Arab"
+            }
+        },
+        "direction": "rtl"
+    },
+    {
+        "display": "Uzbek (Cyrillic)",
+        "native": "ўзбекча (Кирил)",
+        "code": "uz-Cyrl",
+        "details": {
+            "language": {
+                "display": "Uzbek",
+                "native": "ўзбекча",
+                "code": "uz"
+            },
+            "script": {
+                "display": "Cyrillic",
+                "native": "Кирил",
+                "code": "Cyrl"
+            }
         },
         "direction": "ltr"
     },
@@ -6014,7 +7333,29 @@
                 "native": "o‘zbek",
                 "code": "uz"
             },
-            "script": { "display": "Latin", "native": "lotin", "code": "Latn" }
+            "script": {
+                "display": "Latin",
+                "native": "lotin",
+                "code": "Latn"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "Vai (Latin)",
+        "native": "Vai (Latn)",
+        "code": "vai-Latn",
+        "details": {
+            "language": {
+                "display": "Vai",
+                "native": "Vai",
+                "code": "vai"
+            },
+            "script": {
+                "display": "Latin",
+                "native": "Latn",
+                "code": "Latn"
+            }
         },
         "direction": "ltr"
     },
@@ -6054,7 +7395,11 @@
                 "native": "Èdè Yorùbá",
                 "code": "yo"
             },
-            "territory": { "display": "Benin", "native": "Bɛ̀nɛ̀", "code": "BJ" }
+            "territory": {
+                "display": "Benin",
+                "native": "Bɛ̀nɛ̀",
+                "code": "BJ"
+            }
         },
         "direction": "ltr"
     },
@@ -6108,11 +7453,61 @@
         "direction": "ltr"
     },
     {
+        "display": "Cantonese (China) (Traditional)",
+        "native": "粵語 (中國) (繁體)",
+        "code": "yue-Hant-CN",
+        "details": {
+            "language": {
+                "display": "Cantonese",
+                "native": "粵語",
+                "code": "yue"
+            },
+            "territory": {
+                "display": "China",
+                "native": "中國",
+                "code": "CN"
+            },
+            "script": {
+                "display": "Traditional",
+                "native": "繁體",
+                "code": "Hant"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "Cantonese (Macao SAR China) (Traditional)",
+        "native": "粵語 (中國澳門特別行政區) (繁體)",
+        "code": "yue-Hant-MO",
+        "details": {
+            "language": {
+                "display": "Cantonese",
+                "native": "粵語",
+                "code": "yue"
+            },
+            "territory": {
+                "display": "Macao SAR China",
+                "native": "中國澳門特別行政區",
+                "code": "MO"
+            },
+            "script": {
+                "display": "Traditional",
+                "native": "繁體",
+                "code": "Hant"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
         "display": "Chinese",
         "native": "中文",
         "code": "zh",
         "details": {
-            "language": { "display": "Chinese", "native": "中文", "code": "zh" }
+            "language": {
+                "display": "Chinese",
+                "native": "中文",
+                "code": "zh"
+            }
         },
         "direction": "ltr"
     },
@@ -6171,6 +7566,29 @@
                 "display": "Macao SAR China",
                 "native": "中国澳门特别行政区",
                 "code": "MO"
+            },
+            "script": {
+                "display": "Simplified",
+                "native": "简体",
+                "code": "Hans"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
+        "display": "Chinese (Malaysia) (Simplified)",
+        "native": "中文 (马来西亚) (简体)",
+        "code": "zh-Hans-MY",
+        "details": {
+            "language": {
+                "display": "Chinese",
+                "native": "中文",
+                "code": "zh"
+            },
+            "territory": {
+                "display": "Malaysia",
+                "native": "马来西亚",
+                "code": "MY"
             },
             "script": {
                 "display": "Simplified",
@@ -6268,11 +7686,38 @@
         "direction": "ltr"
     },
     {
+        "display": "Chinese (Malaysia) (Traditional)",
+        "native": "中文 (馬來西亞) (繁體)",
+        "code": "zh-Hant-MY",
+        "details": {
+            "language": {
+                "display": "Chinese",
+                "native": "中文",
+                "code": "zh"
+            },
+            "territory": {
+                "display": "Malaysia",
+                "native": "馬來西亞",
+                "code": "MY"
+            },
+            "script": {
+                "display": "Traditional",
+                "native": "繁體",
+                "code": "Hant"
+            }
+        },
+        "direction": "ltr"
+    },
+    {
         "display": "Zulu",
         "native": "isiZulu",
         "code": "zu",
         "details": {
-            "language": { "display": "Zulu", "native": "isiZulu", "code": "zu" }
+            "language": {
+                "display": "Zulu",
+                "native": "isiZulu",
+                "code": "zu"
+            }
         },
         "direction": "ltr"
     }

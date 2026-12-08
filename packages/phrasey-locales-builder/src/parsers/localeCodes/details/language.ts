@@ -18,6 +18,8 @@ export class PhraseyLocaleCodesExtendedLanguage {
 
     static async parseDisplay(code: string, language: string): Promise<string> {
         const data = await PhraseyCldrLocaleNamesLanguages.parse(code);
-        return data.main[code]!.localeDisplayNames.languages[language]!;
+        return (
+            data.main[code]!.localeDisplayNames.languages[language] ?? language
+        );
     }
 }

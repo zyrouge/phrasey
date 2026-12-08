@@ -2292,9 +2292,9 @@ __metadata:
   dependencies:
     "@types/node": "npm:^26.6.11"
     "@zyrouge/phrasey-locales-shared": "npm:*"
-    cldr-core: "npm:^45.0.0"
-    cldr-localenames-modern: "npm:^45.0.0"
-    cldr-misc-modern: "npm:^45.0.0"
+    cldr-core: "npm:^49.0.0"
+    cldr-localenames-full: "npm:^49.0.0"
+    cldr-misc-full: "npm:^49.0.0"
     phrasey: "npm:*"
     rimraf: "npm:^6.1.4"
     ts-node: "npm:^10.9.2"
@@ -2691,28 +2691,28 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cldr-core@npm:^45.0.0":
-  version: 45.0.0
-  resolution: "cldr-core@npm:45.0.0"
-  checksum: 10c0/fa0635779b911f6d3c08f20e0099294e100ae90975c1a2e834a993cf3dc90734193715ad3a7b63727c2458f4bf027cd34fc4c14f3c3931ac848fb2daae051521
+"cldr-core@npm:^49.0.0":
+  version: 49.0.0
+  resolution: "cldr-core@npm:49.0.0"
+  checksum: 10c0/38a8ad804e586df266283a52869e54ccddf910420b0131753bc8cf24e99554393a57e020ab6d269e25e3fbcc1eb83385daea8d8d4b38258dd2bfbfe7888b1731
   languageName: node
   linkType: hard
 
-"cldr-localenames-modern@npm:^45.0.0":
-  version: 45.0.0
-  resolution: "cldr-localenames-modern@npm:45.0.0"
+"cldr-localenames-full@npm:^49.0.0":
+  version: 49.0.0
+  resolution: "cldr-localenames-full@npm:49.0.0"
   peerDependencies:
-    cldr-core: 45.0.0
-  checksum: 10c0/08f3e3104edcca4ebd9c0548cd328850b51ab2b1c5f1a2c6dd53525bb9a93d78f4b181bd5ebf2673a23d457120144cc42665d076b419d15361c9ce3da77435a3
+    cldr-core: 49.0.0
+  checksum: 10c0/75d448acc9b6c96fe9b5aae414b9eddb3bb6fef0d1c227f6d59ce7b6e50675fcd2cf0e658d441c033034198c82f275f93846090c32b774bf900f2f704db1d2b4
   languageName: node
   linkType: hard
 
-"cldr-misc-modern@npm:^45.0.0":
-  version: 45.0.0
-  resolution: "cldr-misc-modern@npm:45.0.0"
+"cldr-misc-full@npm:^49.0.0":
+  version: 49.0.0
+  resolution: "cldr-misc-full@npm:49.0.0"
   peerDependencies:
-    cldr-core: 45.0.0
-  checksum: 10c0/8a657f0314c82da809781b629d9a3c1add07c9c9076b26487947c8a63776b521b78f8c6a726cfe0ae6944adec0414f061004244c259265732b98a9b89eb821b5
+    cldr-core: 49.0.0
+  checksum: 10c0/57085688f0ef4987ed6b1dac8615ce5c3df1b1fb81c45c5a62964dc08c3eb0cab9abb9ddf4be08b9f1d714b0e577bec7c34d098223f2d1b2ae4486ee2618d40d
   languageName: node
   linkType: hard
 

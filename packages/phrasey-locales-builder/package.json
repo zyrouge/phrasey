@@ -14,9 +14,9 @@
     "license": "MIT",
     "dependencies": {
         "@zyrouge/phrasey-locales-shared": "*",
-        "cldr-core": "^45.0.0",
-        "cldr-localenames-modern": "^45.0.0",
-        "cldr-misc-modern": "^45.0.0"
+        "cldr-core": "^49.0.0",
+        "cldr-localenames-full": "^49.0.0",
+        "cldr-misc-full": "^49.0.0"
     },
     "devDependencies": {
         "@types/node": "^26.6.11",

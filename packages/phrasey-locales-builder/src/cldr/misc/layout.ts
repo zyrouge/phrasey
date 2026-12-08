@@ -24,7 +24,7 @@ export class PhraseyCldrMiscLayout {
         code: string,
     ): Promise<PhraseyCldrMiscLayoutType<string>> {
         return PhraseyCldrJson.parse(
-            "cldr-misc-modern",
+            "cldr-misc-full",
             `main/${code}/layout.json`,
         );
     }
