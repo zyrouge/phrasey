@@ -16,7 +16,7 @@ export class PhraseyCldrLocaleNamesTerritories {
         code: string,
     ): Promise<PhraseyCldrLocaleNamesTerritoriesType<string>> {
         return PhraseyCldrJson.parse(
-            "cldr-localenames-modern",
+            "cldr-localenames-full",
             `main/${code}/territories.json`,
         );
     }

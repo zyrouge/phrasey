@@ -14,9 +14,9 @@ export type PhraseyCldrLocaleNamesScriptsType<Code extends string> =
 export class PhraseyCldrLocaleNamesScripts {
     static async parse(
         code: string,
-    ): Promise<PhraseyCldrLocaleNamesScriptsType<string>> {
-        return PhraseyCldrJson.parse(
-            "cldr-localenames-modern",
+    ): Promise<PhraseyCldrLocaleNamesScriptsType<string> | undefined> {
+        return PhraseyCldrJson.parseOptional(
+            "cldr-localenames-full",
             `main/${code}/scripts.json`,
         );
     }

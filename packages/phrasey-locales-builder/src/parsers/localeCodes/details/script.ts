@@ -19,6 +19,6 @@ export class PhraseyLocaleCodesExtendedScriptCode {
 
     static async parseDisplay(code: string, script: string): Promise<string> {
         const data = await PhraseyCldrLocaleNamesScripts.parse(code);
-        return data.main[code]!.localeDisplayNames.scripts[script]!;
+        return data?.main[code]?.localeDisplayNames.scripts[script] ?? script;
     }
 }

@@ -8,7 +8,7 @@ const start = async () => {
     const localeCodes = await PhraseyLocaleBuilder.build({
         displayLocaleCode: "en",
     });
-    await writeFile(outputFile, JSON.stringify(localeCodes));
+    await writeFile(outputFile, `${JSON.stringify(localeCodes, null, 4)}\n`);
 };
 
 start();
