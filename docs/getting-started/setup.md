@@ -1,5 +1,9 @@
 # Getting Started
 
+## Requirements
+
+Phrasey requires Node.js 22.22.0 or newer.
+
 ## Installation
 
 Can be installed from using [NPM](https://www.npmjs.com/package/phrasey) or [Yarn](https://yarnpkg.com/package/phrasey).

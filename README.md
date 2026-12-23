@@ -4,6 +4,8 @@
 
 A full-blown i18n build system.
 
+Requires Node.js 22.22.0 or newer.
+
 [![npm](https://img.shields.io/npm/v/phrasey)](https://npmjs.com/package/phrasey)
 [![npm](https://img.shields.io/npm/dw/phrasey)](https://npmjs.com/package/phrasey)
 [![GitHub](https://img.shields.io/github/license/zyrouge/phrasey)](https://github.com/zyrouge/phrasey)
