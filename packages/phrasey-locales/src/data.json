@@ -582,24 +582,6 @@
         "direction": "ltr"
     },
     {
-        "display": "Azerbaijani (Cyrillic)",
-        "native": "азәрбајҹан (Кирил)",
-        "code": "az-Cyrl",
-        "details": {
-            "language": {
-                "display": "Azerbaijani",
-                "native": "азәрбајҹан",
-                "code": "az"
-            },
-            "script": {
-                "display": "Cyrillic",
-                "native": "Кирил",
-                "code": "Cyrl"
-            }
-        },
-        "direction": "ltr"
-    },
-    {
         "display": "Azerbaijani (Latin)",
         "native": "azərbaycan (latın)",
         "code": "az-Latn",
@@ -612,24 +594,6 @@
             "script": {
                 "display": "Latin",
                 "native": "latın",
-                "code": "Latn"
-            }
-        },
-        "direction": "ltr"
-    },
-    {
-        "display": "Baluchi (Latin)",
-        "native": "Balóchi (Látin Engrézi (Látin) Engrézi (Látin, Amrikáay Tepákén Están) syáhag: Látini)",
-        "code": "bal-Latn",
-        "details": {
-            "language": {
-                "display": "Baluchi",
-                "native": "Balóchi",
-                "code": "bal"
-            },
-            "script": {
-                "display": "Latin",
-                "native": "Látin Engrézi (Látin) Engrézi (Látin, Amrikáay Tepákén Están) syáhag: Látini",
                 "code": "Latn"
             }
         },
@@ -714,24 +678,6 @@
                 "display": "Bosnian",
                 "native": "bosanski",
                 "code": "bs"
-            }
-        },
-        "direction": "ltr"
-    },
-    {
-        "display": "Bosnian (Cyrillic)",
-        "native": "босански (ћирилица)",
-        "code": "bs-Cyrl",
-        "details": {
-            "language": {
-                "display": "Bosnian",
-                "native": "босански",
-                "code": "bs"
-            },
-            "script": {
-                "display": "Cyrillic",
-                "native": "ћирилица",
-                "code": "Cyrl"
             }
         },
         "direction": "ltr"
@@ -3884,277 +3830,6 @@
         "direction": "rtl"
     },
     {
-        "display": "Fula (Adlam)",
-        "native": "𞤆𞤵𞤤𞤢𞤪 (𞤀𞤁𞤂𞤢𞤃)",
-        "code": "ff-Adlm",
-        "details": {
-            "language": {
-                "display": "Fula",
-                "native": "𞤆𞤵𞤤𞤢𞤪",
-                "code": "ff"
-            },
-            "script": {
-                "display": "Adlam",
-                "native": "𞤀𞤁𞤂𞤢𞤃",
-                "code": "Adlm"
-            }
-        },
-        "direction": "rtl"
-    },
-    {
-        "display": "Fula (Burkina Faso) (Adlam)",
-        "native": "𞤆𞤵𞤤𞤢𞤪 (𞤄𞤵𞤪𞤳𞤭𞤲𞤢 𞤊𞤢𞤧𞤮𞥅) (𞤀𞤁𞤂𞤢𞤃)",
-        "code": "ff-Adlm-BF",
-        "details": {
-            "language": {
-                "display": "Fula",
-                "native": "𞤆𞤵𞤤𞤢𞤪",
-                "code": "ff"
-            },
-            "territory": {
-                "display": "Burkina Faso",
-                "native": "𞤄𞤵𞤪𞤳𞤭𞤲𞤢 𞤊𞤢𞤧𞤮𞥅",
-                "code": "BF"
-            },
-            "script": {
-                "display": "Adlam",
-                "native": "𞤀𞤁𞤂𞤢𞤃",
-                "code": "Adlm"
-            }
-        },
-        "direction": "rtl"
-    },
-    {
-        "display": "Fula (Cameroon) (Adlam)",
-        "native": "𞤆𞤵𞤤𞤢𞤪 (𞤑𞤢𞤥𞤢𞤪𞤵𞥅𞤲) (𞤀𞤁𞤂𞤢𞤃)",
-        "code": "ff-Adlm-CM",
-        "details": {
-            "language": {
-                "display": "Fula",
-                "native": "𞤆𞤵𞤤𞤢𞤪",
-                "code": "ff"
-            },
-            "territory": {
-                "display": "Cameroon",
-                "native": "𞤑𞤢𞤥𞤢𞤪𞤵𞥅𞤲",
-                "code": "CM"
-            },
-            "script": {
-                "display": "Adlam",
-                "native": "𞤀𞤁𞤂𞤢𞤃",
-                "code": "Adlm"
-            }
-        },
-        "direction": "rtl"
-    },
-    {
-        "display": "Fula (Ghana) (Adlam)",
-        "native": "𞤆𞤵𞤤𞤢𞤪 (𞤘𞤢𞤲𞤢) (𞤀𞤁𞤂𞤢𞤃)",
-        "code": "ff-Adlm-GH",
-        "details": {
-            "language": {
-                "display": "Fula",
-                "native": "𞤆𞤵𞤤𞤢𞤪",
-                "code": "ff"
-            },
-            "territory": {
-                "display": "Ghana",
-                "native": "𞤘𞤢𞤲𞤢",
-                "code": "GH"
-            },
-            "script": {
-                "display": "Adlam",
-                "native": "𞤀𞤁𞤂𞤢𞤃",
-                "code": "Adlm"
-            }
-        },
-        "direction": "rtl"
-    },
-    {
-        "display": "Fula (Gambia) (Adlam)",
-        "native": "𞤆𞤵𞤤𞤢𞤪 (𞤘𞤢𞤥𞤦𞤭𞤴𞤢) (𞤀𞤁𞤂𞤢𞤃)",
-        "code": "ff-Adlm-GM",
-        "details": {
-            "language": {
-                "display": "Fula",
-                "native": "𞤆𞤵𞤤𞤢𞤪",
-                "code": "ff"
-            },
-            "territory": {
-                "display": "Gambia",
-                "native": "𞤘𞤢𞤥𞤦𞤭𞤴𞤢",
-                "code": "GM"
-            },
-            "script": {
-                "display": "Adlam",
-                "native": "𞤀𞤁𞤂𞤢𞤃",
-                "code": "Adlm"
-            }
-        },
-        "direction": "rtl"
-    },
-    {
-        "display": "Fula (Guinea-Bissau) (Adlam)",
-        "native": "𞤆𞤵𞤤𞤢𞤪 (𞤘𞤭𞤲𞤫-𞤄𞤭𞤧𞤢𞤱𞤮𞥅) (𞤀𞤁𞤂𞤢𞤃)",
-        "code": "ff-Adlm-GW",
-        "details": {
-            "language": {
-                "display": "Fula",
-                "native": "𞤆𞤵𞤤𞤢𞤪",
-                "code": "ff"
-            },
-            "territory": {
-                "display": "Guinea-Bissau",
-                "native": "𞤘𞤭𞤲𞤫-𞤄𞤭𞤧𞤢𞤱𞤮𞥅",
-                "code": "GW"
-            },
-            "script": {
-                "display": "Adlam",
-                "native": "𞤀𞤁𞤂𞤢𞤃",
-                "code": "Adlm"
-            }
-        },
-        "direction": "rtl"
-    },
-    {
-        "display": "Fula (Liberia) (Adlam)",
-        "native": "𞤆𞤵𞤤𞤢𞤪 (𞤂𞤢𞤦𞤭𞤪𞤭𞤴𞤢𞥄) (𞤀𞤁𞤂𞤢𞤃)",
-        "code": "ff-Adlm-LR",
-        "details": {
-            "language": {
-                "display": "Fula",
-                "native": "𞤆𞤵𞤤𞤢𞤪",
-                "code": "ff"
-            },
-            "territory": {
-                "display": "Liberia",
-                "native": "𞤂𞤢𞤦𞤭𞤪𞤭𞤴𞤢𞥄",
-                "code": "LR"
-            },
-            "script": {
-                "display": "Adlam",
-                "native": "𞤀𞤁𞤂𞤢𞤃",
-                "code": "Adlm"
-            }
-        },
-        "direction": "rtl"
-    },
-    {
-        "display": "Fula (Mauritania) (Adlam)",
-        "native": "𞤆𞤵𞤤𞤢𞤪 (𞤃𞤮𞤪𞤼𞤢𞤲𞤭𞥅) (𞤀𞤁𞤂𞤢𞤃)",
-        "code": "ff-Adlm-MR",
-        "details": {
-            "language": {
-                "display": "Fula",
-                "native": "𞤆𞤵𞤤𞤢𞤪",
-                "code": "ff"
-            },
-            "territory": {
-                "display": "Mauritania",
-                "native": "𞤃𞤮𞤪𞤼𞤢𞤲𞤭𞥅",
-                "code": "MR"
-            },
-            "script": {
-                "display": "Adlam",
-                "native": "𞤀𞤁𞤂𞤢𞤃",
-                "code": "Adlm"
-            }
-        },
-        "direction": "rtl"
-    },
-    {
-        "display": "Fula (Niger) (Adlam)",
-        "native": "𞤆𞤵𞤤𞤢𞤪 (𞤐𞤭𞥅𞤶𞤫𞤪) (𞤀𞤁𞤂𞤢𞤃)",
-        "code": "ff-Adlm-NE",
-        "details": {
-            "language": {
-                "display": "Fula",
-                "native": "𞤆𞤵𞤤𞤢𞤪",
-                "code": "ff"
-            },
-            "territory": {
-                "display": "Niger",
-                "native": "𞤐𞤭𞥅𞤶𞤫𞤪",
-                "code": "NE"
-            },
-            "script": {
-                "display": "Adlam",
-                "native": "𞤀𞤁𞤂𞤢𞤃",
-                "code": "Adlm"
-            }
-        },
-        "direction": "rtl"
-    },
-    {
-        "display": "Fula (Nigeria) (Adlam)",
-        "native": "𞤆𞤵𞤤𞤢𞤪 (𞤐𞤢𞤶𞤫𞤪𞤭𞤴𞤢𞥄) (𞤀𞤁𞤂𞤢𞤃)",
-        "code": "ff-Adlm-NG",
-        "details": {
-            "language": {
-                "display": "Fula",
-                "native": "𞤆𞤵𞤤𞤢𞤪",
-                "code": "ff"
-            },
-            "territory": {
-                "display": "Nigeria",
-                "native": "𞤐𞤢𞤶𞤫𞤪𞤭𞤴𞤢𞥄",
-                "code": "NG"
-            },
-            "script": {
-                "display": "Adlam",
-                "native": "𞤀𞤁𞤂𞤢𞤃",
-                "code": "Adlm"
-            }
-        },
-        "direction": "rtl"
-    },
-    {
-        "display": "Fula (Sierra Leone) (Adlam)",
-        "native": "𞤆𞤵𞤤𞤢𞤪 (𞤅𞤢𞤪𞤢𞤤𞤮𞤲) (𞤀𞤁𞤂𞤢𞤃)",
-        "code": "ff-Adlm-SL",
-        "details": {
-            "language": {
-                "display": "Fula",
-                "native": "𞤆𞤵𞤤𞤢𞤪",
-                "code": "ff"
-            },
-            "territory": {
-                "display": "Sierra Leone",
-                "native": "𞤅𞤢𞤪𞤢𞤤𞤮𞤲",
-                "code": "SL"
-            },
-            "script": {
-                "display": "Adlam",
-                "native": "𞤀𞤁𞤂𞤢𞤃",
-                "code": "Adlm"
-            }
-        },
-        "direction": "rtl"
-    },
-    {
-        "display": "Fula (Senegal) (Adlam)",
-        "native": "𞤆𞤵𞤤𞤢𞤪 (𞤅𞤫𞤲𞤫𞤺𞤢𞥄𞤤) (𞤀𞤁𞤂𞤢𞤃)",
-        "code": "ff-Adlm-SN",
-        "details": {
-            "language": {
-                "display": "Fula",
-                "native": "𞤆𞤵𞤤𞤢𞤪",
-                "code": "ff"
-            },
-            "territory": {
-                "display": "Senegal",
-                "native": "𞤅𞤫𞤲𞤫𞤺𞤢𞥄𞤤",
-                "code": "SN"
-            },
-            "script": {
-                "display": "Adlam",
-                "native": "𞤀𞤁𞤂𞤢𞤃",
-                "code": "Adlm"
-            }
-        },
-        "direction": "rtl"
-    },
-    {
         "display": "Finnish",
         "native": "suomi",
         "code": "fi",
@@ -5555,96 +5230,6 @@
         "direction": "ltr"
     },
     {
-        "display": "Konkani (Latin)",
-        "native": "Konknni (Romi)",
-        "code": "kok-Latn",
-        "details": {
-            "language": {
-                "display": "Konkani",
-                "native": "Konknni",
-                "code": "kok"
-            },
-            "script": {
-                "display": "Latin",
-                "native": "Romi",
-                "code": "Latn"
-            }
-        },
-        "direction": "ltr"
-    },
-    {
-        "display": "Kashmiri (Devanagari)",
-        "native": "कॉशुर (देवनागरी)",
-        "code": "ks-Deva",
-        "details": {
-            "language": {
-                "display": "Kashmiri",
-                "native": "कॉशुर",
-                "code": "ks"
-            },
-            "script": {
-                "display": "Devanagari",
-                "native": "देवनागरी",
-                "code": "Deva"
-            }
-        },
-        "direction": "ltr"
-    },
-    {
-        "display": "Kuvi (Devanagari)",
-        "native": "कुवि (देवनागरी)",
-        "code": "kxv-Deva",
-        "details": {
-            "language": {
-                "display": "Kuvi",
-                "native": "कुवि",
-                "code": "kxv"
-            },
-            "script": {
-                "display": "Devanagari",
-                "native": "देवनागरी",
-                "code": "Deva"
-            }
-        },
-        "direction": "ltr"
-    },
-    {
-        "display": "Kuvi (Odia)",
-        "native": "କୁୱି (ଅଡ଼ିଆ)",
-        "code": "kxv-Orya",
-        "details": {
-            "language": {
-                "display": "Kuvi",
-                "native": "କୁୱି",
-                "code": "kxv"
-            },
-            "script": {
-                "display": "Odia",
-                "native": "ଅଡ଼ିଆ",
-                "code": "Orya"
-            }
-        },
-        "direction": "ltr"
-    },
-    {
-        "display": "Kuvi (Telugu)",
-        "native": "కువి (తెలుగు)",
-        "code": "kxv-Telu",
-        "details": {
-            "language": {
-                "display": "Kuvi",
-                "native": "కువి",
-                "code": "kxv"
-            },
-            "script": {
-                "display": "Telugu",
-                "native": "తెలుగు",
-                "code": "Telu"
-            }
-        },
-        "direction": "ltr"
-    },
-    {
         "display": "Kyrgyz",
         "native": "кыргызча",
         "code": "ky",
@@ -6062,24 +5647,6 @@
             }
         },
         "direction": "ltr"
-    },
-    {
-        "display": "Punjabi (Arabic)",
-        "native": "پنجابی (عربی)",
-        "code": "pa-Arab",
-        "details": {
-            "language": {
-                "display": "Punjabi",
-                "native": "پنجابی",
-                "code": "pa"
-            },
-            "script": {
-                "display": "Arabic",
-                "native": "عربی",
-                "code": "Arab"
-            }
-        },
-        "direction": "rtl"
     },
     {
         "display": "Punjabi (Gurmukhi)",
@@ -6582,42 +6149,6 @@
         "direction": "rtl"
     },
     {
-        "display": "Sindhi (Devanagari)",
-        "native": "सिन्धी (देवनागिरी)",
-        "code": "sd-Deva",
-        "details": {
-            "language": {
-                "display": "Sindhi",
-                "native": "सिन्धी",
-                "code": "sd"
-            },
-            "script": {
-                "display": "Devanagari",
-                "native": "देवनागिरी",
-                "code": "Deva"
-            }
-        },
-        "direction": "ltr"
-    },
-    {
-        "display": "Tachelhit (Latin)",
-        "native": "Tashelḥiyt (Latn)",
-        "code": "shi-Latn",
-        "details": {
-            "language": {
-                "display": "Tachelhit",
-                "native": "Tashelḥiyt",
-                "code": "shi"
-            },
-            "script": {
-                "display": "Latin",
-                "native": "Latn",
-                "code": "Latn"
-            }
-        },
-        "direction": "ltr"
-    },
-    {
         "display": "Sinhala",
         "native": "සිංහල",
         "code": "si",
@@ -6960,24 +6491,6 @@
         "direction": "ltr"
     },
     {
-        "display": "suz (Sunuwar)",
-        "native": "𑯒𑯅𑯍𑯅𑯓𑯖𑯄 (𑯒𑯅𑯍𑯅𑯓𑯖𑯄)",
-        "code": "suz-Sunu",
-        "details": {
-            "language": {
-                "display": "suz",
-                "native": "𑯒𑯅𑯍𑯅𑯓𑯖𑯄",
-                "code": "suz"
-            },
-            "script": {
-                "display": "Sunuwar",
-                "native": "𑯒𑯅𑯍𑯅𑯓𑯖𑯄",
-                "code": "Sunu"
-            }
-        },
-        "direction": "ltr"
-    },
-    {
         "display": "Swedish",
         "native": "svenska",
         "code": "sv",
@@ -7288,42 +6801,6 @@
         "direction": "ltr"
     },
     {
-        "display": "Uzbek (Arabic)",
-        "native": "اوزبیک (عربی)",
-        "code": "uz-Arab",
-        "details": {
-            "language": {
-                "display": "Uzbek",
-                "native": "اوزبیک",
-                "code": "uz"
-            },
-            "script": {
-                "display": "Arabic",
-                "native": "عربی",
-                "code": "Arab"
-            }
-        },
-        "direction": "rtl"
-    },
-    {
-        "display": "Uzbek (Cyrillic)",
-        "native": "ўзбекча (Кирил)",
-        "code": "uz-Cyrl",
-        "details": {
-            "language": {
-                "display": "Uzbek",
-                "native": "ўзбекча",
-                "code": "uz"
-            },
-            "script": {
-                "display": "Cyrillic",
-                "native": "Кирил",
-                "code": "Cyrl"
-            }
-        },
-        "direction": "ltr"
-    },
-    {
         "display": "Uzbek (Latin)",
         "native": "o‘zbek (lotin)",
         "code": "uz-Latn",
@@ -7336,24 +6813,6 @@
             "script": {
                 "display": "Latin",
                 "native": "lotin",
-                "code": "Latn"
-            }
-        },
-        "direction": "ltr"
-    },
-    {
-        "display": "Vai (Latin)",
-        "native": "Vai (Latn)",
-        "code": "vai-Latn",
-        "details": {
-            "language": {
-                "display": "Vai",
-                "native": "Vai",
-                "code": "vai"
-            },
-            "script": {
-                "display": "Latin",
-                "native": "Latn",
                 "code": "Latn"
             }
         },
