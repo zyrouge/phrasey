@@ -38,6 +38,7 @@
         "@types/fs-extra": "^11.0.4",
         "@types/node": "^26.6.11",
         "rimraf": "^6.1.4",
+        "tsx": "^4.23.15",
         "typescript": "^6.0.3"
     },
     "type": "module"
