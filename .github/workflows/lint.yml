@@ -4,6 +4,9 @@ on:
     push:
         branches:
             - main
+    pull_request:
+        branches:
+            - main
     workflow_dispatch:
 
 jobs:
@@ -18,8 +21,14 @@ jobs:
                   node-version: lts/*
                   cache: yarn
 
+            - name: Enable Corepack
+              run: corepack enable
+
             - name: 🚧 Install dependencies
               run: yarn install --immutable
 
             - name: 🚨 Lint
               run: yarn lint
+
+            - name: 👷 Build
+              run: yarn build
