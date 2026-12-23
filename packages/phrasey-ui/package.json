@@ -15,7 +15,7 @@
         "solid-js": "^1.9.20"
     },
     "peerDependencies": {
-        "phrasey": "2.x"
+        "phrasey": "2.x || 3.x"
     },
     "devDependencies": {
         "@iconify-icon/solid": "^2.3.0",
