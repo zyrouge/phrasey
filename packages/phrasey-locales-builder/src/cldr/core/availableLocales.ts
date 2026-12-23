@@ -8,16 +8,7 @@ export interface PhraseyCldrCoreAvailableLocalesType {
 }
 
 interface PhraseyCldrCoreCoverageLevelsType {
-    coverageLevels: Record<string, string>;
     effectiveCoverageLevels: Record<string, string>;
-}
-
-interface PhraseyCldrCoreParentLocalesType {
-    supplemental: {
-        parentLocales: {
-            parentLocale: Record<string, string>;
-        };
-    };
 }
 
 export class PhraseyCldrCoreAvailableLocales {
@@ -32,29 +23,13 @@ export class PhraseyCldrCoreAvailableLocales {
                 "cldr-core",
                 "coverageLevels.json",
             );
-        const parents =
-            await PhraseyCldrJson.parse<PhraseyCldrCoreParentLocalesType>(
-                "cldr-core",
-                "supplemental/parentLocales.json",
-            );
-        const parentLocale = parents.supplemental.parentLocales.parentLocale;
-        const isModern = (code: string) => {
-            let current: string | undefined = code;
-            for (let depth = 0; depth < 8 && current; depth++) {
-                if (
-                    coverage.effectiveCoverageLevels[current] === "modern" ||
-                    coverage.coverageLevels[current] === "modern"
-                ) {
-                    return true;
-                }
-                current =
-                    parentLocale[current] ??
-                    (current.includes("-")
-                        ? current.slice(0, current.lastIndexOf("-"))
-                        : undefined);
-            }
-            return false;
-        };
+        // effectiveCoverageLevels["und"] is "modern", so never inherit
+        // coverage through parent locales. Retain legacy modern codes that
+        // CLDR still classifies below modern.
+        const legacyModernLocales = new Set(["nb", "nb-SJ"]);
+        const isModern = (code: string) =>
+            coverage.effectiveCoverageLevels[code] === "modern" ||
+            legacyModernLocales.has(code);
         return {
             availableLocales: {
                 modern: core.availableLocales.full.filter(isModern),
