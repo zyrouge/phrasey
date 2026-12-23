@@ -23,7 +23,7 @@
         "zod": "^4.6.7"
     },
     "peerDependencies": {
-        "phrasey": "2.x"
+        "phrasey": "2.x || 3.x"
     },
     "devDependencies": {
         "@types/fs-extra": "^11.0.4",
