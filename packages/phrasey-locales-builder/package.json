@@ -12,6 +12,9 @@
     },
     "author": "Zyrouge",
     "license": "MIT",
+    "engines": {
+        "node": ">=22.22.0"
+    },
     "dependencies": {
         "@zyrouge/phrasey-locales-shared": "*",
         "cldr-core": "^49.0.0",
