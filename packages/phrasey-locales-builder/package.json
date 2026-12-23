@@ -15,6 +15,9 @@
     "engines": {
         "node": ">=22.22.0"
     },
+    "peerDependencies": {
+        "phrasey": "2.x || 3.x"
+    },
     "dependencies": {
         "@zyrouge/phrasey-locales-shared": "*",
         "cldr-core": "^49.0.0",

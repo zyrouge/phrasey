@@ -8,7 +8,6 @@
     ],
     "scripts": {
         "build:data": "node scripts/generate-data.js",
-        "prebuild": "npm run build:data",
         "build": "rimraf ./dist && tsc && node scripts/copy-data.js"
     },
     "author": "Zyrouge",

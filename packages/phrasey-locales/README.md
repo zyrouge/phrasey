@@ -14,6 +14,16 @@ Read about [Phrasey](https://zyrouge.github.io/phrasey/getting-started/).
 npm install --save-dev @zyrouge/phrasey-locales
 ```
 
+## Regenerating locale data
+
+Locale data is generated from CLDR. After updating the CLDR dependencies, regenerate `src/data.json` from the repository root:
+
+```bash
+yarn workspace @zyrouge/phrasey-locales build:data
+```
+
+The `build:data` script must be run explicitly because Yarn 4 does not run prebuild hooks.
+
 ## License
 
 [MIT](./LICENSE)
