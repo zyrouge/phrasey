@@ -1,5 +1,6 @@
 import { Command } from "commander";
-import enquirer, { Prompt } from "enquirer";
+import enquirer from "enquirer";
+import type { Prompt } from "enquirer";
 import fs from "fs-extra";
 import p from "path";
 import {

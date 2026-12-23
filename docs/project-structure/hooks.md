@@ -2,7 +2,11 @@
 
 Hooks can be used to do your own things during the build process.
 
-Only javascript files can be specified since they are imported using `require`.
+Hooks are loaded using `require`, so both CommonJS and ESM hook files are supported on Node.js 22.22.0 or newer:
+
+- CommonJS hooks (such as `.cjs` files or `.js` files using `module.exports`) continue to work as before.
+- ESM hooks (such as `.mjs` files or `.js` files in a `"type": "module"` package) are supported when they export the handler as `export default`, which is loaded through Node.js `require(esm)`.
+- ESM hooks must not use top-level `await`, since top-level await is not supported by `require(esm)`.
 
 ::: tip
 
@@ -149,6 +153,8 @@ interface PhraseyHooksHandler {
 ```
 
 ## Example
+
+The following CommonJS hook file can be loaded as a `.cjs` file or a `.js` file using `module.exports`:
 
 ```js
 /**

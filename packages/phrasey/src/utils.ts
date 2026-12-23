@@ -53,11 +53,18 @@ export const PhraseyTreeLike = {
 export const PhraseySafeResolvePackage = (packageName: string) => {
     try {
         return require(packageName);
-        // eslint-disable-next-line @typescript-eslint/no-unused-vars
-    } catch (_) {
-        throw new PhraseyError(
-            `Cannot import format package named "${packageName}". Did you install it?`,
-        );
+    } catch (error) {
+        const code =
+            typeof error === "object" && error !== null && "code" in error
+                ? error.code
+                : undefined;
+        if (code === "MODULE_NOT_FOUND") {
+            throw new PhraseyError(
+                `Cannot import format package named "${packageName}". Did you install it?`,
+                { cause: error },
+            );
+        }
+        throw error;
     }
 };
 

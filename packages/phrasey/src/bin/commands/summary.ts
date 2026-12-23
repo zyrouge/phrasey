@@ -20,7 +20,7 @@ const { ensureFile, writeFile } = fs;
 
 export const SummaryCommand = new Command()
     .name("summary")
-    .description("Build the project.")
+    .description("Generate a summary of the project.")
     .addOption(PhraseyCliConfigOptionFlags.configFile)
     .addOption(PhraseyCliConfigOptionFlags.configFormat)
     .action(async (options) => {

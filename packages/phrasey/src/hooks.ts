@@ -76,6 +76,9 @@ export class PhraseyHooks {
         options: Record<string, any>,
     ): PhraseyResult<true, Error> {
         try {
+            // Loaded with require() so CommonJS (module.exports) and ESM
+            // (export default) hooks both work via Node.js require(esm), but
+            // ESM hooks with top-level await are not supported.
             const imported = require(path);
             const handler: PhraseyHooksHandler = imported?.default ?? imported;
             this.addHandler({ path, options, handler });
