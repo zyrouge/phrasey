@@ -2299,6 +2299,8 @@ __metadata:
     rimraf: "npm:^6.1.4"
     ts-node: "npm:^10.9.2"
     typescript: "npm:^6.0.3"
+  peerDependencies:
+    phrasey: 2.x || 3.x
   languageName: unknown
   linkType: soft
 
@@ -4223,7 +4225,7 @@ __metadata:
     typescript: "npm:^6.0.3"
     zod: "npm:^4.6.7"
   peerDependencies:
-    phrasey: 2.x
+    phrasey: 2.x || 3.x
   languageName: unknown
   linkType: soft
 
@@ -4244,7 +4246,7 @@ __metadata:
     vite: "npm:^8.4.1"
     vite-plugin-solid: "npm:^2.11.17"
   peerDependencies:
-    phrasey: 2.x
+    phrasey: 2.x || 3.x
   languageName: unknown
   linkType: soft
 
